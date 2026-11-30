@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T01:28:09+00:00",
+ "generated_at": "2026-11-30T19:09:42+00:00",
  "committee_ids": [
   81,
   135,
@@ -62,11 +62,22 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_ev_28979",
+   "title": "Formal meeting (oral evidence session): Future of UK compute in the age of AI",
+   "url": "https://committees.parliament.uk/event/28979/",
+   "published_at": "2026-12-08T10:00:00",
+   "summary": "To be confirmed",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 193,
+   "_part": "events"
+  },
+  {
    "item_id": "cmt_ev_28913",
    "title": "Reappointment of Professor David Miles CBE to the OBR's Budget Responsibility Committee",
    "url": "https://committees.parliament.uk/event/28913/",
    "published_at": "2026-12-02T14:00:00",
-   "summary": "The Grimond Room, Portcullis House · Reappointment of Professor David Miles CBE to the OBR's Budget Responsibility Committee",
+   "summary": "The Thatcher Room, Portcullis House · Reappointment of Professor David Miles CBE to the OBR's Budget Responsibility Committee",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 158,
@@ -121,7 +132,7 @@
    "title": "Formal meeting (oral evidence session): UK trade with the EU",
    "url": "https://committees.parliament.uk/event/28943/",
    "published_at": "2026-12-01T14:00:00",
-   "summary": "The Thatcher Room, Portcullis House",
+   "summary": "Room 8, Palace of Westminster",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 365,
@@ -159,6 +170,16 @@
    "_is_event": true,
    "committee_id": 158,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_news_430_UlR5bG5Db0cyNF8zVUswTWQtM1kwekd1OEpFaURR",
+   "title": "Applications are now open for schools to take part in the next Youth Engagement Programme",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbWRNLXA3SFowZlJlaHBNNUppc0IzYmdnZUFrZ1QwOUczalF4WFRLYkw1OVhKdnFMNEVHa05nWHZ2d2pJRVNuak1jcTlKYXJLaV9HODk2Z3IyRmNJRjJ3eUFDdm5tVFJTUEhVamJ5aXZYM1ptaXJXQlIzR1VvdXBfRGlyMUY4QzVLa0E3bjdRQ0N5X0VJTmhHa0drMFU0LVBSaWljOFhPYV8wTkxEVms4bXl3LUFGYlBLLXR6WHlhSVppN1owVHlrWXlQVE40clpzQ2hVWklEcVhhLTJKQWVoM0EtN2ZzWHFGUlR5bG5Db0cyNF8zVUswTWQtM1kwekd1OEpFaURR?oc=5",
+   "published_at": "2026-11-30T14:07:18+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 430,
+   "_part": "news"
   },
   {
    "item_id": "cmt_ev_28673",
@@ -861,16 +882,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_news_378_dDRUemdERkF0aEZpdlpNZGF1RjhwMS1nU3Rjc2Zn",
-   "title": "MPs to examine use of NDAs in media and entertainment industries",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVVNFbjJfR0dwWmIyemR5UVZ4bFBPRVdwbEo4ZHV6MnNJLWdsanJCamVCbFZ5LVNwVTNzVUNHZHdTOHljU1h3eDFhNGlTMW10a1pvcndfQlhXRGYzVm5idDQ2SG1WOTNuYW10a1lWYllBSFVvSktFbkliU2pUVnNvcW5yMkdBVDZnd3ZrbUZyVWlKY1NmTi1UWUowTmtxSmUwSkstNjFjOXREZHpYVTlEcElVZXJZVzNtVzg2UzlteXlLUXdKTEhQa3AtcE41TDZ5NmtITTlsWDRwUDhQdDRUemdERkF0aEZpdlpNZGF1RjhwMS1nU3Rjc2Zn?oc=5",
-   "published_at": "2026-11-17T18:11:31+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 378,
-   "_part": "news"
-  },
-  {
    "item_id": "cmt_pub_55867",
    "title": "Letter from the Chair to Rt Hon Lisa Nandy MP, Secretary of State for Digital, Culture, Media and Sport, regarding abuse and standards, 17 November 2026",
    "url": "https://committees.parliament.uk/publications/55867/documents/315189/default/",
@@ -908,6 +919,16 @@
    "summary": "",
    "doc_type": "committee news",
    "committee_id": 81,
+   "_part": "news"
+  },
+  {
+   "item_id": "cmt_news_378_dDRUemdERkF0aEZpdlpNZGF1RjhwMS1nU3Rjc2Zn",
+   "title": "MPs to examine use of NDAs in media and entertainment industries",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVVNFbjJfR0dwWmIyemR5UVZ4bFBPRVdwbEo4ZHV6MnNJLWdsanJCamVCbFZ5LVNwVTNzVUNHZHdTOHljU1h3eDFhNGlTMW10a1pvcndfQlhXRGYzVm5idDQ2SG1WOTNuYW10a1lWYllBSFVvSktFbkliU2pUVnNvcW5yMkdBVDZnd3ZrbUZyVWlKY1NmTi1UWUowTmtxSmUwSkstNjFjOXREZHpYVTlEcElVZXJZVzNtVzg2UzlteXlLUXdKTEhQa3AtcE41TDZ5NmtITTlsWDRwUDhQdDRUemdERkF0aEZpdlpNZGF1RjhwMS1nU3Rjc2Zn?oc=5",
+   "published_at": "2026-11-17T08:00:00+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 378,
    "_part": "news"
   },
   {
@@ -1571,16 +1592,6 @@
    "_part": "news"
   },
   {
-   "item_id": "cmt_news_81_FxbEoyT0c5VWFPdnhJOFNMUFVvQk5qakRlbWZWUQ",
-   "title": "Prime Minister should make tackling England’s obesity crisis his personal mission, says Health Committee",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQSWZoNEIwcTFLWTlrMGtaYkp5VFQtUTRvd1lsYUtkM2ZyY2pPcDNnc29nVnZRcEM1S3V0Y01RWUU5YURRcUx1QVp5aFV4YkNhZF82VXY4RzhJQmZrSEFTbVFnblhqYWd1Z0k2OFd0TXA4RUtlaG9MUEFRNkFwenZVVnMtT0RJLXcydkxOdXdmYTJXY1k1RUZ6NW55MWFvZW1hUkFRcC1NdFFCQTVLMHBSbko2RzBpRmM3REtBSUNZZjZLR1VzVnJGNXZuODNDdHRHT1Fwd2djU20xRm9vZGFHa3dXdGFaLVR1aTZPd1JqZVRBb2dqdkNXTlVtX2JjWmlYQnFxbEoyT0c5VWFPdnhJOFNMUFVvQk5qakRlbWZWUQ?oc=5",
-   "published_at": "2026-10-30T07:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 81,
-   "_part": "news"
-  },
-  {
    "item_id": "cmt_pub_55581",
    "title": "6th Report - The obesity moonshot: making obesity a political priority",
    "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmhealth/676/report.html",
@@ -1589,16 +1600,6 @@
    "doc_type": "committee report",
    "committee_id": 81,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_158_hQV25xc2ZmaV90QW5pLWZMTFI4aXRkdWJXQXZ5Sg",
-   "title": "Potential Budget leak: FCA and HM Treasury letters published",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRG92elozM0UyM1lMU1dBc1BaVGZEOWZ6NmhRNFJNakZRZnlnNm02cWdjWVlhcEhoZTRWSHJoYlk1Z3RHZjJ4dUdlbVRKRzhTMXdoTTJnZWRvd0N6WmFtUExsV0xGaTZrSjRQYjk2SFpuRl9UZks1b0loQkxFZjk1ODB3NENRdnN4dEI1Z3Z5dzFuQjF2Wjk2SVFOTjVfekd0bnk1bDFKQllVeHFGR0FYTkFaLWdHM3hQV25xc2ZmaV90QW5pLWZMTFI4aXRkdWJXQXZ5Sg?oc=5",
-   "published_at": "2026-10-29T07:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 158,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_55568",

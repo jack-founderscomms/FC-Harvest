@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:09:42+00:00",
+ "generated_at": "2026-12-02T02:24:39+00:00",
  "committee_ids": [
   81,
   135,
@@ -73,6 +73,17 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_ev_28882",
+   "title": "Formal meeting (oral evidence session): Children and Young People's Mental Health",
+   "url": "https://committees.parliament.uk/event/28882/",
+   "published_at": "2026-12-08T09:30:00",
+   "summary": "TBC",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 81,
+   "_part": "events"
+  },
+  {
    "item_id": "cmt_ev_28913",
    "title": "Reappointment of Professor David Miles CBE to the OBR's Budget Responsibility Committee",
    "url": "https://committees.parliament.uk/event/28913/",
@@ -117,6 +128,46 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_pub_56113",
+   "title": "Letter from the Secretary of State relating to the UK-EU Summit and on the introduction of the European Partnership Bill, 20 November 2026",
+   "url": "https://committees.parliament.uk/publications/56113/documents/316462/default/",
+   "published_at": "2026-12-01T17:00:00",
+   "summary": "Correspondence · Inquiry: UK trade with the EU",
+   "doc_type": "committee correspondence",
+   "committee_id": 365,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56114",
+   "title": "Letter from the Minister of State for Trade relating to the UK's trade relationship with Thailand, 24 November 2026",
+   "url": "https://committees.parliament.uk/publications/56114/documents/316465/default/",
+   "published_at": "2026-12-01T17:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 365,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56116",
+   "title": "Letter to the Ministers of State for Trade and for the Middle East, North Africa, Afghanistan and Pakistan relating to sanctions on Illegal Settlements in the Occupied Palestinian Territory, 23 November 2026",
+   "url": "https://committees.parliament.uk/publications/56116/documents/316464/default/",
+   "published_at": "2026-12-01T17:00:00",
+   "summary": "Correspondence · Inquiry: The UK's trade sanctions regime",
+   "doc_type": "committee correspondence",
+   "committee_id": 783,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56118",
+   "title": "Letter to the Ministers for Trade, for the Ministry of Defence and for the Foreign, Commonwealth and Development Office relating to export controls developments, 1 December 2026",
+   "url": "https://committees.parliament.uk/publications/56118/documents/316468/default/",
+   "published_at": "2026-12-01T17:00:00",
+   "summary": "Correspondence · Inquiry: Export controls",
+   "doc_type": "committee correspondence",
+   "committee_id": 783,
+   "_part": "publications"
+  },
+  {
    "item_id": "cmt_ev_28795",
    "title": "Formal meeting (oral evidence session): Tax reform",
    "url": "https://committees.parliament.uk/event/28795/",
@@ -150,6 +201,26 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_pub_56100",
+   "title": "Correspondence from the Financial Conduct Authority to the Chair, relating to follow up to the evidence session on 13 October, dated 25 November 2026",
+   "url": "https://committees.parliament.uk/publications/56100/documents/316421/default/",
+   "published_at": "2026-12-01T10:38:00",
+   "summary": "Correspondence · Inquiry: Work of the Financial Conduct Authority",
+   "doc_type": "committee correspondence",
+   "committee_id": 158,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56108",
+   "title": "Letter from Anne Lyden, Director-General, National Galleries of Scotland, regarding National Galleries of Scotland’s contribution and opportunities, 26 November 2026",
+   "url": "https://committees.parliament.uk/publications/56108/documents/316431/default/",
+   "published_at": "2026-12-01T10:10:00",
+   "summary": "Correspondence · Inquiry: Tourism",
+   "doc_type": "committee correspondence",
+   "committee_id": 378,
+   "_part": "publications"
+  },
+  {
    "item_id": "cmt_ev_28891",
    "title": "Formal meeting (oral evidence session): Future of UK compute in the age of AI",
    "url": "https://committees.parliament.uk/event/28891/",
@@ -159,6 +230,36 @@
    "_is_event": true,
    "committee_id": 193,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_pub_56106",
+   "title": "Letter from Rt Hon Lisa Nandy MP, Secretary of State for Digital, Culture, Media and Sport, regarding the Information Commission, 26 November 2026",
+   "url": "https://committees.parliament.uk/publications/56106/documents/316428/default/",
+   "published_at": "2026-12-01T10:00:00",
+   "summary": "Correspondence · Inquiry: The work of the Department for Digital, Culture, Media and Sport",
+   "doc_type": "committee correspondence",
+   "committee_id": 378,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56101",
+   "title": "Correspondence  from HMRC to the Chair, relating to follow up on Tobacco Track & Trace and Council Tax revaluation, dated 26 November 2026",
+   "url": "https://committees.parliament.uk/publications/56101/documents/316422/default/",
+   "published_at": "2026-12-01T09:56:00",
+   "summary": "Correspondence · Inquiry: Work of HM Revenue and Customs",
+   "doc_type": "committee correspondence",
+   "committee_id": 158,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56107",
+   "title": "Letter from Maggie Carver CBE DL, Interim Chair, Information Commission’s Office, regarding the Information Commission’s Office, 25 November 2026",
+   "url": "https://committees.parliament.uk/publications/56107/documents/316430/default/",
+   "published_at": "2026-12-01T09:55:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 378,
+   "_part": "publications"
   },
   {
    "item_id": "cmt_ev_28894",
@@ -213,6 +314,16 @@
    "_part": "news"
   },
   {
+   "item_id": "cmt_news_365_hFWkZnNS1xcUlmWTM2aEpHQ2VabG5QX0dpMlo0UQ",
+   "title": "\"Black Fraud-Day\": BIST Committee calls for new rules and enforcement to “identify and punish” retailers and scammers costing UK consumers billions each year",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNN3ZGUUVUTFVnUUczTXJZVnBYak1mSTdpMGE2V19TUVRXWnZTV084eDl1S1k2UXhGdGhMdFNMVTFqY0VSXy1MOExBa3ExbktJa2liMW9sdnFwbXRnc2REWjFCSTMzUjdMWmhfeHRZLXJzbFBKRWhZVGtYZFFpVlE3dXJSSFNuSC03S3h2VTFyYUlUZGV4RVFlWGM1VzBpX0lYcVQtY29rdTUyWGstMHBSUDBoT0RyUmxsQy1OdjZNNlJQODNFVEs0SXVzVVhOLWZEc1JUaWt4TktqYWh6WTFMVm82UERUa0NFTFdkeTVFbDlZWUVfazREenVjeFdzZWRNS1A0NmhiUmRKNXRNaDV2blh0R0ZiSG1WMTVCaC0tTERaRDd3NXFQNUhoYWoyb1FONkwxTmRCZl8yeEVOVE5TRFdWRFduM1YzQllCTGtYbnNTOWtjRXFrSGhFWkZnNS1xcUlmWTM2aEpHQ2VabG5QX0dpMlo0UQ?oc=5",
+   "published_at": "2026-11-27T13:39:27+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 365,
+   "_part": "news"
+  },
+  {
    "item_id": "cmt_pub_56062",
    "title": "Letter to Anthropic relating to the report from Model Evaluation & Threat Research (METR) on AI research and development at Anthropic, 27 November 2026",
    "url": "https://committees.parliament.uk/publications/56062/documents/316207/default/",
@@ -240,16 +351,6 @@
    "summary": "",
    "doc_type": "committee news",
    "committee_id": 81,
-   "_part": "news"
-  },
-  {
-   "item_id": "cmt_news_135_83MElDVkQ1VlgtOUdHZFpxMTNzTW8wSlFTa2JHTQ",
-   "title": "Professor Christopher Smith endorsed as Executive Chair of Research England",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQS3pjc0pNYzdqNFRBN0lDdFVCM18xYWhQbEVyZE5nODhEeE1LQlhUd2t0a0wwUUZiNUlUZlJnamF0WHRiaHctX3BPeFJqSVRQSjF3ZlVmZzNsaXFVOXhHNEdubHNkSWJJRUt5SkVTZU4ySGRyb0pLUGtCOVdmQmQxbWhkUVZBcUJmUnZ3VzhWYUJDTWR1Um5NZWNvdWVaLWZZMkZ3OTdtLUFWeE5qdlQxbGpxSFFtSnNIVDlLTVF2VVBoWk9ObXFzREtMRHpPR0ZMQXpsNmp1LTgtMVRNTV8xQ0NxMy11NU9yeE83MElDVkQ1VlgtOUdHZFpxMTNzTW8wSlFTa2JHTQ?oc=5",
-   "published_at": "2026-11-27T09:17:31+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 135,
    "_part": "news"
   },
   {
@@ -628,28 +729,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_ev_28761",
-   "title": "Formal meeting (oral evidence session): Fiscal devolution in England",
-   "url": "https://committees.parliament.uk/event/28761/",
-   "published_at": "2026-11-24T15:00:00",
-   "summary": "Room 2, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 175,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_28846",
-   "title": "Formal meeting (oral evidence session): Entrepreneurship and business",
-   "url": "https://committees.parliament.uk/event/28846/",
-   "published_at": "2026-11-24T14:15:00",
-   "summary": "The Grimond Room, Portcullis House",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 365,
-   "_part": "events"
-  },
-  {
    "item_id": "cmt_pub_55969",
    "title": "Letter from Rt Hon Lisa Nandy MP, Secretary of State for Digital, Culture, Media and Sport, regarding the Ticket Tout Ban Bill, 20 November 2026",
    "url": "https://committees.parliament.uk/publications/55969/documents/315682/default/",
@@ -678,28 +757,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 378,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_ev_28863",
-   "title": "Formal meeting (oral evidence session): Future of UK compute in the age of AI",
-   "url": "https://committees.parliament.uk/event/28863/",
-   "published_at": "2026-11-24T10:00:00",
-   "summary": "Room 3, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 193,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_28501",
-   "title": "Formal meeting (oral evidence session): Children's tv and video content",
-   "url": "https://committees.parliament.uk/event/28501/",
-   "published_at": "2026-11-24T09:30:00",
-   "summary": "Room 16, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 378,
-   "_part": "events"
   },
   {
    "item_id": "cmt_pub_55948",
@@ -1312,16 +1369,6 @@
    "_part": "news"
   },
   {
-   "item_id": "cmt_pub_55679",
-   "title": "9th Report – Critical minerals",
-   "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmbeis/132/report.html",
-   "published_at": "2026-11-05T00:01:00",
-   "summary": "Report",
-   "doc_type": "committee report",
-   "committee_id": 365,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_pub_55699",
    "title": "9th Report – Critical minerals",
    "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmbeis/132/report.html",
@@ -1339,16 +1386,6 @@
    "summary": "Correspondence",
    "doc_type": "committee correspondence",
    "committee_id": 517,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55708",
-   "title": "Letter to Gordon Brothers relating to giving evidence in front of the Committee, 4 November 2026",
-   "url": "https://committees.parliament.uk/publications/55708/documents/309666/default/",
-   "published_at": "2026-11-04T15:00:00",
-   "summary": "Correspondence · Inquiry: Poundland",
-   "doc_type": "committee correspondence",
-   "committee_id": 365,
    "_part": "publications"
   },
   {
@@ -1702,26 +1739,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55534",
-   "title": "Letter from Rt Hon Ian Murray MP, Minister for Creative Industries, Media and Online Safety, regarding Critical Undersea Infrastructure Security and Resilience: Proposals for modernising the UK's legislation, 22 October 2026",
-   "url": "https://committees.parliament.uk/publications/55534/documents/308450/default/",
-   "published_at": "2026-10-27T10:20:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 378,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55527",
-   "title": "Letter from Jim McMahon OBE MP, Minister for Local Government, Devolution and Regional Growth, regarding English Devolution and Community Empowerment (Mayor of London Licensing Powers) SI, 19 October 2026",
-   "url": "https://committees.parliament.uk/publications/55527/documents/308443/default/",
-   "published_at": "2026-10-27T10:15:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 378,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_pub_55504",
    "title": "Correspondence from Minister Frith- Government Response to the National Commission into the Regulation of AI in Healthcare",
    "url": "https://committees.parliament.uk/publications/55504/documents/308141/default/",
@@ -1819,16 +1836,6 @@
    "summary": "Correspondence · Inquiry: Digital centre of government",
    "doc_type": "committee correspondence",
    "committee_id": 135,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55411",
-   "title": "Letter from the Chair to Baroness Twycross, Minister for Heritage, regarding Protecting built heritage response, 20 October 2026",
-   "url": "https://committees.parliament.uk/publications/55411/documents/307600/default/",
-   "published_at": "2026-10-20T10:15:00",
-   "summary": "Correspondence · Inquiry: Protecting built heritage",
-   "doc_type": "committee correspondence",
-   "committee_id": 378,
    "_part": "publications"
   },
   {
@@ -2092,16 +2099,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55161",
-   "title": "Correspondence from the Chair to Dame Linda Dobbs relating to the progress of the Dobbs Review, dated 2 September 2026",
-   "url": "https://committees.parliament.uk/publications/55161/documents/306778/default/",
-   "published_at": "2026-10-13T05:36:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 158,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_inq_10012",
    "title": "New regular evidence sessions: The work of the Department for Business, Innovation, Science and Trade",
    "url": "https://committees.parliament.uk/work/10012/",
@@ -2130,16 +2127,6 @@
    "doc_type": "inquiry",
    "committee_id": 158,
    "_part": "inquiries"
-  },
-  {
-   "item_id": "cmt_pub_55127",
-   "title": "Correspondence from the Chair to the Permanent Secretary and Chief Executive of HMRC relating to tax implications of investigation into conduct of Manchester City Football Club Ltd, dated 1 October 2026",
-   "url": "https://committees.parliament.uk/publications/55127/documents/306195/default/",
-   "published_at": "2026-10-01T05:00:00",
-   "summary": "Correspondence · Inquiry: Work of HM Revenue and Customs",
-   "doc_type": "committee correspondence",
-   "committee_id": 158,
-   "_part": "publications"
   },
   {
    "item_id": "cmt_inq_10013",
@@ -3316,26 +3303,6 @@
    "title": "Letter from the Minister of State for Trade relating to Russia’s oil trade and use of crypto-assets, 16 February 2026",
    "url": "https://committees.parliament.uk/publications/51800/documents/287370/default/",
    "published_at": "2026-02-24T16:35:00",
-   "summary": "Correspondence · Inquiry: The UK's trade sanctions regime",
-   "doc_type": "committee correspondence",
-   "committee_id": 783,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_51799",
-   "title": "Letter to the Minister of State for Trade and the Economic Secretary to the Treasury relating to Russia's oil trade and use of crypto-assets, 2 February 2026",
-   "url": "https://committees.parliament.uk/publications/51799/documents/287369/default/",
-   "published_at": "2026-02-24T16:30:00",
-   "summary": "Correspondence · Inquiry: The UK's trade sanctions regime",
-   "doc_type": "committee correspondence",
-   "committee_id": 783,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_51797",
-   "title": "Letter to the Minister of State for Trade and HM Revenue and Customs relating to the enforcement of UK trade sanctions, 2 February 2026",
-   "url": "https://committees.parliament.uk/publications/51797/documents/287364/default/",
-   "published_at": "2026-02-24T16:10:00",
    "summary": "Correspondence · Inquiry: The UK's trade sanctions regime",
    "doc_type": "committee correspondence",
    "committee_id": 783,

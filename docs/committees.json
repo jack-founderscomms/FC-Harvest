@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T02:24:39+00:00",
+ "generated_at": "2026-12-03T07:15:44+00:00",
  "committee_ids": [
   81,
   135,
@@ -29,11 +29,22 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_ev_28991",
+   "title": "Bank of England monetary policy independence at 30: Still fit for purpose?",
+   "url": "https://committees.parliament.uk/event/28991/",
+   "published_at": "2026-12-09T14:00:00",
+   "summary": "The Thatcher Room, Portcullis House · Bank of England monetary policy independence at 30: Still fit for purpose?",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 158,
+   "_part": "events"
+  },
+  {
    "item_id": "cmt_ev_28707",
    "title": "Formal meeting (oral evidence session): Children’s social care",
    "url": "https://committees.parliament.uk/event/28707/",
    "published_at": "2026-12-09T11:00:00",
-   "summary": "To be Confirmed",
+   "summary": "Room 3, Palace of Westminster",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 430,
@@ -44,7 +55,7 @@
    "title": "Formal meeting (oral evidence session): The Online Safety Act: implementation and impact",
    "url": "https://committees.parliament.uk/event/28961/",
    "published_at": "2026-12-09T10:00:00",
-   "summary": "To be confirmed",
+   "summary": "Room 4, Palace of Westminster",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 170,
@@ -55,10 +66,21 @@
    "title": "Formal meeting (oral evidence session): Tax reform",
    "url": "https://committees.parliament.uk/event/28796/",
    "published_at": "2026-12-08T15:00:00",
-   "summary": "To be confirmed",
+   "summary": "Room 1, Palace of Westminster",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 175,
+   "_part": "events"
+  },
+  {
+   "item_id": "cmt_ev_28960",
+   "title": "Formal meeting (oral evidence session): UK export support services",
+   "url": "https://committees.parliament.uk/event/28960/",
+   "published_at": "2026-12-08T14:00:00",
+   "summary": "The Grimond Room, Portcullis House",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 365,
    "_part": "events"
   },
   {
@@ -66,7 +88,7 @@
    "title": "Formal meeting (oral evidence session): Future of UK compute in the age of AI",
    "url": "https://committees.parliament.uk/event/28979/",
    "published_at": "2026-12-08T10:00:00",
-   "summary": "To be confirmed",
+   "summary": "Room 2, Palace of Westminster",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 193,
@@ -77,11 +99,93 @@
    "title": "Formal meeting (oral evidence session): Children and Young People's Mental Health",
    "url": "https://committees.parliament.uk/event/28882/",
    "published_at": "2026-12-08T09:30:00",
-   "summary": "TBC",
+   "summary": "The Boothroyd Room, Portcullis House",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 81,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_ev_28990",
+   "title": "Insurers: Consumer duty One-off oral evidence session",
+   "url": "https://committees.parliament.uk/event/28990/",
+   "published_at": "2026-12-08T09:30:00",
+   "summary": "The Thatcher Room, Portcullis House · Insurers",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 158,
+   "_part": "events"
+  },
+  {
+   "item_id": "cmt_ev_28674",
+   "title": "Formal meeting (oral evidence session): Non-Disclosure Agreements",
+   "url": "https://committees.parliament.uk/event/28674/",
+   "published_at": "2026-12-08T09:30:00",
+   "summary": "Room 16, Palace of Westminster",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 378,
+   "_part": "events"
+  },
+  {
+   "item_id": "cmt_pub_56164",
+   "title": "5th Report - The reappointment of Professor David Miles to the Budget Responsibility Committee of the Office for Budget Responsibility",
+   "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmtreasy/795/report.html",
+   "published_at": "2026-12-03T00:01:00",
+   "summary": "Report · Inquiry: Reappointment of Professor David Miles CBE to the OBR's Budget Responsibility Committee",
+   "doc_type": "committee report",
+   "committee_id": 158,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56081",
+   "title": "Correspondence from the Secretary of State for Digital, Culture, Media and Sport, re Independent Review of Culture, Accountability and Governance at the Information Commission, 26 November 2026",
+   "url": "https://committees.parliament.uk/publications/56081/documents/316299/default/",
+   "published_at": "2026-12-03T00:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 135,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56082",
+   "title": "Correspondence from ICO, re independent review into the ICO’s culture, accountability and governance, 26 November 2026",
+   "url": "https://committees.parliament.uk/publications/56082/documents/316301/default/",
+   "published_at": "2026-12-03T00:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 135,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56083",
+   "title": "Correspondence from Minister for Creative Industries, Media and Online Safety, re updates to the Online safety act codes of practice, 16 November 2026",
+   "url": "https://committees.parliament.uk/publications/56083/documents/316303/default/",
+   "published_at": "2026-12-03T00:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 135,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56123",
+   "title": "Correspondence from Baroness Merron - Menopause in NHS Health Check",
+   "url": "https://committees.parliament.uk/publications/56123/documents/316483/default/",
+   "published_at": "2026-12-02T14:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 81,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56124",
+   "title": "Correspondence from DEFRA - SPS agreement",
+   "url": "https://committees.parliament.uk/publications/56124/documents/316484/default/",
+   "published_at": "2026-12-02T14:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 81,
+   "_part": "publications"
   },
   {
    "item_id": "cmt_ev_28913",
@@ -95,6 +199,16 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_pub_56146",
+   "title": "Letter from Lord Hanson of Flint, Minister of State, Home Office",
+   "url": "https://committees.parliament.uk/publications/56146/documents/316555/default/",
+   "published_at": "2026-12-02T12:23:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 193,
+   "_part": "publications"
+  },
+  {
    "item_id": "cmt_ev_28154",
    "title": "Formal meeting (oral evidence session): Children’s social care",
    "url": "https://committees.parliament.uk/event/28154/",
@@ -104,6 +218,36 @@
    "_is_event": true,
    "committee_id": 430,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_pub_56138",
+   "title": "Letter from Gordon Brothers relating to an invite to appear before the Committee on 11 November, 5 November 2026",
+   "url": "https://committees.parliament.uk/publications/56138/documents/316524/default/",
+   "published_at": "2026-12-02T10:16:00",
+   "summary": "Correspondence · Inquiry: Poundland",
+   "doc_type": "committee correspondence",
+   "committee_id": 365,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56137",
+   "title": "Letter from Gordon Brothers relating to Poundland entering administration, 27 November 2026",
+   "url": "https://committees.parliament.uk/publications/56137/documents/316523/default/",
+   "published_at": "2026-12-02T10:11:00",
+   "summary": "Correspondence · Inquiry: Poundland",
+   "doc_type": "committee correspondence",
+   "committee_id": 365,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56136",
+   "title": "Letter to Gordon Brothers relating to a request to appear before the Committee in January 2027, 1 December 2026",
+   "url": "https://committees.parliament.uk/publications/56136/documents/316522/default/",
+   "published_at": "2026-12-02T10:08:00",
+   "summary": "Correspondence · Inquiry: Poundland",
+   "doc_type": "committee correspondence",
+   "committee_id": 365,
+   "_part": "publications"
   },
   {
    "item_id": "cmt_ev_28897",
@@ -294,6 +438,16 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_inq_10172",
+   "title": "New non-inquiry session: Insurers",
+   "url": "https://committees.parliament.uk/work/10172/",
+   "published_at": "2026-11-30T00:00:00",
+   "summary": "Non-inquiry session",
+   "doc_type": "inquiry",
+   "committee_id": 158,
+   "_part": "inquiries"
+  },
+  {
    "item_id": "cmt_news_378_ejlkcDdpd3VzZkxvaHJKckRFWG15ZE9EU1FlbXVB",
    "title": "Protecting built heritage: DCMS Committee publishes additional government response to report",
    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOZ3pXZXZLeEFteGdjY2ZESHVMZTNsYTRmN2V5TEo2NUR2Y3JlYVZQUHJwQ3JHM0RyYmdMY2FBVnBCZkhLV3lFd0QwRzBZWkxIbjlpSTA2Um1tSGNjdDBITXpoMVRhWUtUdXRZSEV0c0dhUHg2ZTdabThrMzlkWEtmUFI3OGxNNDM4R0tGNzhtUWV1d2w1d1l3M0lFeXdUUmxkRW9oQkUyZUIybGNGaVdSTHdONF9pbi1GdGZfNjVzMlVjNDlwYnVPVGJNNXI4NEVYTGo2ZGptSFkwUlhCN0RBQTBZMjVXRG1fUTVZZU45WlpfaGJxQ2FTSFp3VUFuS0REejlkcDdpd3VzZkxvaHJKckRFWG15ZE9EU1FlbXVB?oc=5",
@@ -311,16 +465,6 @@
    "summary": "",
    "doc_type": "committee news",
    "committee_id": 135,
-   "_part": "news"
-  },
-  {
-   "item_id": "cmt_news_365_hFWkZnNS1xcUlmWTM2aEpHQ2VabG5QX0dpMlo0UQ",
-   "title": "\"Black Fraud-Day\": BIST Committee calls for new rules and enforcement to “identify and punish” retailers and scammers costing UK consumers billions each year",
-   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNN3ZGUUVUTFVnUUczTXJZVnBYak1mSTdpMGE2V19TUVRXWnZTV084eDl1S1k2UXhGdGhMdFNMVTFqY0VSXy1MOExBa3ExbktJa2liMW9sdnFwbXRnc2REWjFCSTMzUjdMWmhfeHRZLXJzbFBKRWhZVGtYZFFpVlE3dXJSSFNuSC03S3h2VTFyYUlUZGV4RVFlWGM1VzBpX0lYcVQtY29rdTUyWGstMHBSUDBoT0RyUmxsQy1OdjZNNlJQODNFVEs0SXVzVVhOLWZEc1JUaWt4TktqYWh6WTFMVm82UERUa0NFTFdkeTVFbDlZWUVfazREenVjeFdzZWRNS1A0NmhiUmRKNXRNaDV2blh0R0ZiSG1WMTVCaC0tTERaRDd3NXFQNUhoYWoyb1FONkwxTmRCZl8yeEVOVE5TRFdWRFduM1YzQllCTGtYbnNTOWtjRXFrSGhFWkZnNS1xcUlmWTM2aEpHQ2VabG5QX0dpMlo0UQ?oc=5",
-   "published_at": "2026-11-27T13:39:27+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 365,
    "_part": "news"
   },
   {
@@ -344,13 +488,13 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_news_81_aWllLbnVBOTU4VHlNbzJzUWVWRVNnQmJoWEdER2s",
-   "title": "MPs call for hospital bed occupancy target and plan to end corridor care for children",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQc2dVZGk5THpCWnVwVEdmcExNdTg1Y0oxVjZmMUN5LVJSSHN2S0wzaEFCRC1JRXFFQkZwcHptSzgzeGlpWW5PejdxMzdWRHNXR1VGdWdvalNhOWI3YVlWbzFGTWdRSUJucS1GU3Z4VUVGY2l1OE1YQmFUa2hzY2Fndm16T29KbU5qb3VGbEM1WVJKQnRNUXhialREYTAtVzQwM1dmVmxKdEdFOUctaFlJZ0ZGNG85Z0pDb3hCZ1ZfUU9DUktDZkJ1Ym9sOS10cTZsM28zUGFxZno1YTFpbFlzTHBaLUYwZFV3SlpaWllLbnVBOTU4VHlNbzJzUWVWRVNnQmJoWEdER2s?oc=5",
-   "published_at": "2026-11-27T09:36:43+00:00",
+   "item_id": "cmt_news_135_83MElDVkQ1VlgtOUdHZFpxMTNzTW8wSlFTa2JHTQ",
+   "title": "Professor Christopher Smith endorsed as Executive Chair of Research England",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQS3pjc0pNYzdqNFRBN0lDdFVCM18xYWhQbEVyZE5nODhEeE1LQlhUd2t0a0wwUUZiNUlUZlJnamF0WHRiaHctX3BPeFJqSVRQSjF3ZlVmZzNsaXFVOXhHNEdubHNkSWJJRUt5SkVTZU4ySGRyb0pLUGtCOVdmQmQxbWhkUVZBcUJmUnZ3VzhWYUJDTWR1Um5NZWNvdWVaLWZZMkZ3OTdtLUFWeE5qdlQxbGpxSFFtSnNIVDlLTVF2VVBoWk9ObXFzREtMRHpPR0ZMQXpsNmp1LTgtMVRNTV8xQ0NxMy11NU9yeE83MElDVkQ1VlgtOUdHZFpxMTNzTW8wSlFTa2JHTQ?oc=5",
+   "published_at": "2026-11-27T09:17:31+00:00",
    "summary": "",
    "doc_type": "committee news",
-   "committee_id": 81,
+   "committee_id": 135,
    "_part": "news"
   },
   {
@@ -402,16 +546,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 378,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_365_jUjl4ZWd0Z3RFRVJvOWJjdXlhUTJURjlZSHZ4T3c",
-   "title": "Business, Innovation, Science and Trade Committee write to Poundland owners Gordon Brothers",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOakxpMlJ2bXo1emdJbEV5bHFpZ0ZUa2FlT01WQlpYS09CUE9YWWVRMGNnR0RWYjFpWWUwRXMxZ2R6cjNZYk1LNzFSWUNKZXl3OGwwbFFkQjdHUXRrNldfdlh3NHYtQUNnSUVIT1BfZERfV0FNRWF5RFl2MUc1WUQtZXVDS1pEai1KQmwxSDRndkI4ZjE0OEJEdFRpbTNCakNaX0J3WWotdktVOWxBek04NWNTcUpWZU5VUEF0QUdYVUUya2JCdFl4LWdJYllXc2E2Y1dNSWdGcFFsVTZvVklDckJFdGY1QUNpNHZoRktzSU5HV2NTNV9FSS1abjZZRHRzZkt0Vk1jUjl4ZWd0Z3RFRVJvOWJjdXlhUTJURjlZSHZ4T3c?oc=5",
-   "published_at": "2026-11-26T06:22:11+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 365,
-   "_part": "news"
   },
   {
    "item_id": "cmt_news_193_vbERnb1RUdEwyUGpwYUp0ZmR5WnpUNm5MamU2VzY",
@@ -544,17 +678,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_ev_28810",
-   "title": "Bank of England Monetary Policy Reports",
-   "url": "https://committees.parliament.uk/event/28810/",
-   "published_at": "2026-11-25T14:00:00",
-   "summary": "The Grimond Room, Portcullis House · Bank of England Monetary Policy Reports",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 158,
-   "_part": "events"
-  },
-  {
    "item_id": "cmt_pub_56031",
    "title": "Letter from Stephanie Peacock MP, Minister for Sport, Tourism, Place and Digital Government, regarding trusted digital verification services, 24 November 2026",
    "url": "https://committees.parliament.uk/publications/56031/documents/315984/default/",
@@ -563,50 +686,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 378,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_ev_28153",
-   "title": "Formal meeting (oral evidence session): Children’s social care",
-   "url": "https://committees.parliament.uk/event/28153/",
-   "published_at": "2026-11-25T11:00:00",
-   "summary": "Room 2, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 430,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_28502",
-   "title": "Formal meeting (oral evidence session): The work of the Independent Football Regulator",
-   "url": "https://committees.parliament.uk/event/28502/",
-   "published_at": "2026-11-25T09:30:00",
-   "summary": "The Grimond Room, Portcullis House",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 378,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_28811",
-   "title": "Oral Evidence",
-   "url": "https://committees.parliament.uk/event/28811/",
-   "published_at": "2026-11-25T09:15:00",
-   "summary": "The Thatcher Room, Portcullis House · Industrial Action",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 81,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_28417",
-   "title": "Formal meeting (oral evidence session): Pre-appointment hearing for the Executive Chair of Research England",
-   "url": "https://committees.parliament.uk/event/28417/",
-   "published_at": "2026-11-25T09:00:00",
-   "summary": "Room 8, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 135,
-   "_part": "events"
   },
   {
    "item_id": "cmt_news_378_xTUFpMTR3Q21Qc2NSYTJ5UlF1bDRISGc0dWhMNFU",
@@ -792,7 +871,7 @@
    "item_id": "cmt_news_193_F5MlNkOFRodnNnUkw4aUJGeEJ4anpUeUhVZjFUQQ",
    "title": "The Future of UK compute in the age of AI inquiry launched",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeXNlS2pLV2VoOUZxS0RFQW9rUGphQThTSUZkNjZ6M2FCMmFKSkZEdGhBbDdmdW5lVjM4YUlqbWthbldNd3hqS2VuamNZUjBTYkxoYnV2cWIxY0hjUDBKdEk1d2d3WTRxUldHMEhGOGlzMjJRZG5mekhkaURpbDBUN0ZwQnVocVo5dzRpWlRiX1BaTEJXYjhnVFZGaUNtUWFHU2JVOVE1X0NsN1ZsMmRFSXVXSS1HV1lIdlpBdERzT2ZGM1g1Szg2a2F5MlNkOFRodnNnUkw4aUJGeEJ4anpUeUhVZjFUQQ?oc=5",
-   "published_at": "2026-11-23T12:47:09+00:00",
+   "published_at": "2026-11-23T08:00:00+00:00",
    "summary": "",
    "doc_type": "committee news",
    "committee_id": 193,
@@ -1199,16 +1278,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55765",
-   "title": "Letter from the Minister for Science, Innovation and Investment relating to the Government Response to the consultation on changes to the UK designs framework, 3 November 2026",
-   "url": "https://committees.parliament.uk/publications/55765/documents/310864/default/",
-   "published_at": "2026-11-10T17:00:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 365,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_news_158_ScExNNFJSTUVkaFl4Rjhjb19HdGhYZEdCRXZMRmc",
    "title": "Leak inquiry launched by the Treasury following Committee pressure",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS01pNkQyLVliUEg5cENwVEVNSXJ6aGNLb2xfOFhIYUN5SW54XzAwaWIxTURvRHNHbXFIVlVPTktpdEVhTmxnVEY5Mk1XWkdfNHBnTXB3eUNjcmVsQVFvc21mYldVY0Q3VDdBd3pqZUZCTDNDOGxGV25nM0VFS3dlWngycWhpWF9PUm1lMFU2YVpzRGxSaHJtYk04MmdYRjJRWDRPeW9aMVJHdFo5a1FqMzNCSE5YREp4a0ZDTmwzSmtScExNNFJSTUVkaFl4Rjhjb19HdGhYZEdCRXZMRmc?oc=5",
@@ -1259,16 +1328,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55298",
-   "title": "Letter to the Secretary of State and Home Secretary relating to the Immigration and Asylum Bill, 13 October 2026",
-   "url": "https://committees.parliament.uk/publications/55298/documents/307114/default/",
-   "published_at": "2026-11-09T09:00:00",
-   "summary": "Correspondence · Inquiry: UK trade with the US",
-   "doc_type": "committee correspondence",
-   "committee_id": 365,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_news_81_V2FUQk1WVndadVZIdGt4ZWR6X1BFYXFac3d1RFR3",
    "title": "Primodos: MPs to examine government’s stance on redress to families",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR0VVM2NnU01maEVlbEZEdVRIei1XTlVoakE0clp0Y1luZGVlMWdnX0s2SkFSVkxfYTZUaFVuSFVuSnYxdTVsc0R1V3pOaEFIUjdmRVQycmNPdGVOdTZFR1I0Sy1uWXJrSXBSdHhDWUhVU0pGTTBqSHRqcTFmcGJCUXFSQnI2X3ZyNTdRcmRFOFEtLWMwaF9XWTZTUV9tRXppYXN5Vmp1U3FaOElNUUt3TWp5ZEFqSW5uanVJcDFOaVFrQnN3cFpVUzRxWDUwdkdFV2FUQk1WVndadVZIdGt4ZWR6X1BFYXFac3d1RFR3?oc=5",
@@ -1296,16 +1355,6 @@
    "summary": "Special Report · Inquiry: Health Bill",
    "doc_type": "committee report",
    "committee_id": 81,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55725",
-   "title": "4th Special Report - The UK-US economic relationship: 250 years on: Government Response",
-   "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmbeis/672/report.html",
-   "published_at": "2026-11-09T00:01:00",
-   "summary": "Special Report · Inquiry: UK trade with the US",
-   "doc_type": "committee report",
-   "committee_id": 365,
    "_part": "publications"
   },
   {
@@ -1619,16 +1668,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_news_365_lkRWx1NTVTcXNNR0dENFYzNUZ2MTh2OWZPQ3JxUQ",
-   "title": "Government has failed to deliver on China promises, says BIST Committee",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQalNQMlpSdGI0dWg5Y0p6SDhWSTVWRHNTdXBqaXVZem9uWlRqc29nRWh0UklBdFdOM1dmaFJ6aWI0eWp1bnQyRS1BR2VWVGItSjEwMDUydFR5YXk4bW56bElvcGRoNXhYZnBrREVPYlY4WWM0WldtWTdHb3ZYZThtQVIwc05RQXJqaG8yYm4ycUhCb0EtOEFoY2lGRHpTc3BLQmFBc25ZY19CVUsza0tVWDYxd0MxV29mS0xHZWFocUczYXVBLTJlWC1ZVjZ1YjJIbG01TkhiWEVYTVhKd3FLMzVOMzhQRXhuLWQ3SWlkRWx1NTVTcXNNR0dENFYzNUZ2MTh2OWZPQ3JxUQ?oc=5",
-   "published_at": "2026-11-02T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 365,
-   "_part": "news"
-  },
-  {
    "item_id": "cmt_pub_55581",
    "title": "6th Report - The obesity moonshot: making obesity a political priority",
    "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmhealth/676/report.html",
@@ -1939,56 +1978,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55345",
-   "title": "Correspondence from NHS Alliance - Follow up on 2 Sep session",
-   "url": "https://committees.parliament.uk/publications/55345/documents/307233/default/",
-   "published_at": "2026-10-14T15:09:00",
-   "summary": "Correspondence · Inquiry: Children and Young People's Mental Health",
-   "doc_type": "committee correspondence",
-   "committee_id": 81,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55346",
-   "title": "Correspondence to HMT - District Valuer and IFRS 16",
-   "url": "https://committees.parliament.uk/publications/55346/documents/307234/default/",
-   "published_at": "2026-10-14T15:09:00",
-   "summary": "Correspondence · Inquiry: Delivering the Neighbourhood Health Service: Estates",
-   "doc_type": "committee correspondence",
-   "committee_id": 81,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55266",
-   "title": "Correspondence from CaSE, re Response to follow-up to oral evidence on Machinery of government changes, 28 September 2026",
-   "url": "https://committees.parliament.uk/publications/55266/documents/307066/default/",
-   "published_at": "2026-10-14T14:47:00",
-   "summary": "Correspondence · Inquiry: Machinery of government changes",
-   "doc_type": "committee correspondence",
-   "committee_id": 135,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55267",
-   "title": "Correspondence from Secretary of State, DCMS, re Acquisition of the business of TalkTalk Telecom Group by BT Group plc. 5 October 2026",
-   "url": "https://committees.parliament.uk/publications/55267/documents/307068/default/",
-   "published_at": "2026-10-14T14:47:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 135,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55268",
-   "title": "Correspondence from Minister for Artificial Intelligence, re AI safety and ARIA governance, 25 September 2026",
-   "url": "https://committees.parliament.uk/publications/55268/documents/307069/default/",
-   "published_at": "2026-10-14T14:47:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 135,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_pub_55256",
    "title": "Correspondence from the Chief Executive of HMRC to Chair relating to Tax Compliance in Professional Football, dated 12 October 2026",
    "url": "https://committees.parliament.uk/publications/55256/documents/307046/default/",
@@ -2083,16 +2072,6 @@
    "title": "Correspondence from the Chair to Minister for Artificial Intelligence relating to frontier AI, dated 4 September 2026",
    "url": "https://committees.parliament.uk/publications/55163/documents/306782/default/",
    "published_at": "2026-10-13T05:38:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 158,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55162",
-   "title": "Correspondence from Dame Linda Dobbs to the Chair relating to the progress of the Dobbs Review, dated 30 September 2026",
-   "url": "https://committees.parliament.uk/publications/55162/documents/306781/default/",
-   "published_at": "2026-10-13T05:37:00",
    "summary": "Correspondence",
    "doc_type": "committee correspondence",
    "committee_id": 158,
@@ -3109,16 +3088,6 @@
    "_part": "inquiries"
   },
   {
-   "item_id": "cmt_inq_9717",
-   "title": "New pre-appointment hearing: Appointment of Katharine Braddick as Deputy Governor for Prudential Regulation at the Bank of England and Chief Executive of the Prudential Regulation Authority",
-   "url": "https://committees.parliament.uk/work/9717/",
-   "published_at": "2026-03-24T00:00:00",
-   "summary": "Pre-appointment hearing",
-   "doc_type": "inquiry",
-   "committee_id": 158,
-   "_part": "inquiries"
-  },
-  {
    "item_id": "cmt_inq_9715",
    "title": "New inquiry: The role of ambulance services in supporting accident and emergency departments' capacity",
    "url": "https://committees.parliament.uk/work/9715/",
@@ -4073,16 +4042,6 @@
    "title": "Minister of State for Science, Research and Innovation response to Don’t fail to scale: seizing the opportunity of engineering biology",
    "url": "https://committees.parliament.uk/publications/47094/documents/243826/default/",
    "published_at": "2025-03-17T12:00:00",
-   "summary": "Government Response",
-   "doc_type": "government_response",
-   "committee_id": 193,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_47093",
-   "title": "Government response to Don’t fail to scale: seizing the opportunity of engineering biology",
-   "url": "https://committees.parliament.uk/publications/47093/documents/243830/default/",
-   "published_at": "2025-03-17T10:00:00",
    "summary": "Government Response",
    "doc_type": "government_response",
    "committee_id": 193,

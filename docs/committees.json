@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:52:16+00:00",
+ "generated_at": "2026-12-04T17:00:43+00:00",
  "committee_ids": [
   81,
   135,
@@ -17,6 +17,17 @@
  ],
  "failed": [],
  "items": [
+  {
+   "item_id": "cmt_ev_29035",
+   "title": "Formal meeting (oral evidence session): The Online Safety Act: implementation and impact",
+   "url": "https://committees.parliament.uk/event/29035/",
+   "published_at": "2027-01-12T14:00:00",
+   "summary": "To be confirmed",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 170,
+   "_part": "events"
+  },
   {
    "item_id": "cmt_ev_28708",
    "title": "Formal meeting (oral evidence session): Children’s social care",
@@ -126,6 +137,46 @@
    "_is_event": true,
    "committee_id": 378,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_pub_56191",
+   "title": "Letter to Anthropic relating to the confidential disclosure to the Committee of the full unredacted METR report on AI research and development at Anthropic, 4 December 2026",
+   "url": "https://committees.parliament.uk/publications/56191/documents/316863/default/",
+   "published_at": "2026-12-04T15:35:00",
+   "summary": "Correspondence · Inquiry: AI adoption, safety and governance",
+   "doc_type": "committee correspondence",
+   "committee_id": 365,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56190",
+   "title": "Letter from Anthropic relating to the letter of 27 November from the Committee on the METR report into AI Research and Development at Anthropic, 4 December 2026",
+   "url": "https://committees.parliament.uk/publications/56190/documents/316849/default/",
+   "published_at": "2026-12-04T14:45:00",
+   "summary": "Correspondence · Inquiry: AI adoption, safety and governance",
+   "doc_type": "committee correspondence",
+   "committee_id": 365,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_news_81_tVVlLU2lLWVpaNzlsNl9sMGp0bllOS1lKR1dEenc",
+   "title": "What would ‘good’ look like? MPs to examine social care at home and abroad",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWnZlTy16UFVQZVBwQ2NQX1ZQZlRGdWJETWV5a09sXzdqVW1CbWVWOTVrRkVTY203aXBLVE1LY0tydV9BWmY3M0VObUNSbzRzTUxrVEFqN3hGLXpPWl9DMnF3czlUZWYwTXhQVFpHVjFpc19pWThHZzJ6cHpjcHZwczBDSXo0MWZjcHVCVllBdWpJdTJ2bmJpbERpaml0MVp1NFotTmJscm5jTkZNbXBnVUlNSTZUWklpNGhBV2dfbmJGQ3paOHEtS1ZiNmxtaTU4YVpfS1FrYTJtVVlLU2lLWVpaNzlsNl9sMGp0bllOS1lKR1dEenc?oc=5",
+   "published_at": "2026-12-04T10:49:34+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 81,
+   "_part": "news"
+  },
+  {
+   "item_id": "cmt_inq_10170",
+   "title": "New inquiry: Delivering good quality adult social care",
+   "url": "https://committees.parliament.uk/work/10170/",
+   "published_at": "2026-12-04T00:00:00",
+   "summary": "Inquiry",
+   "doc_type": "inquiry",
+   "committee_id": 81,
+   "_part": "inquiries"
   },
   {
    "item_id": "cmt_pub_55263",
@@ -505,6 +556,16 @@
    "summary": "",
    "doc_type": "committee news",
    "committee_id": 81,
+   "_part": "news"
+  },
+  {
+   "item_id": "cmt_news_135_83MElDVkQ1VlgtOUdHZFpxMTNzTW8wSlFTa2JHTQ",
+   "title": "Professor Christopher Smith endorsed as Executive Chair of Research England",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQS3pjc0pNYzdqNFRBN0lDdFVCM18xYWhQbEVyZE5nODhEeE1LQlhUd2t0a0wwUUZiNUlUZlJnamF0WHRiaHctX3BPeFJqSVRQSjF3ZlVmZzNsaXFVOXhHNEdubHNkSWJJRUt5SkVTZU4ySGRyb0pLUGtCOVdmQmQxbWhkUVZBcUJmUnZ3VzhWYUJDTWR1Um5NZWNvdWVaLWZZMkZ3OTdtLUFWeE5qdlQxbGpxSFFtSnNIVDlLTVF2VVBoWk9ObXFzREtMRHpPR0ZMQXpsNmp1LTgtMVRNTV8xQ0NxMy11NU9yeE83MElDVkQ1VlgtOUdHZFpxMTNzTW8wSlFTa2JHTQ?oc=5",
+   "published_at": "2026-11-27T09:17:31+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 135,
    "_part": "news"
   },
   {
@@ -1278,26 +1339,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55763",
-   "title": "Letter from the Secretary of State relating to further information following evidence given to the Committee on 20 October, 2 November 2026",
-   "url": "https://committees.parliament.uk/publications/55763/documents/310861/default/",
-   "published_at": "2026-11-10T17:00:00",
-   "summary": "Correspondence · Inquiry: The work of the Department for Business, Innovation, Science and Trade",
-   "doc_type": "committee correspondence",
-   "committee_id": 365,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55764",
-   "title": "Letter to the British Business Bank relating to further information requested by the Committee following the evidence session on 27 October regarding entrepreneurship and business, 3 November 2026",
-   "url": "https://committees.parliament.uk/publications/55764/documents/310862/default/",
-   "published_at": "2026-11-10T17:00:00",
-   "summary": "Correspondence · Inquiry: Entrepreneurship and business",
-   "doc_type": "committee correspondence",
-   "committee_id": 365,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_news_158_ScExNNFJSTUVkaFl4Rjhjb19HdGhYZEdCRXZMRmc",
    "title": "Leak inquiry launched by the Treasury following Committee pressure",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS01pNkQyLVliUEg5cENwVEVNSXJ6aGNLb2xfOFhIYUN5SW54XzAwaWIxTURvRHNHbXFIVlVPTktpdEVhTmxnVEY5Mk1XWkdfNHBnTXB3eUNjcmVsQVFvc21mYldVY0Q3VDdBd3pqZUZCTDNDOGxGV25nM0VFS3dlWngycWhpWF9PUm1lMFU2YVpzRGxSaHJtYk04MmdYRjJRWDRPeW9aMVJHdFo5a1FqMzNCSE5YREp4a0ZDTmwzSmtScExNNFJSTUVkaFl4Rjhjb19HdGhYZEdCRXZMRmc?oc=5",
@@ -1566,26 +1607,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 170,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_81_QTZkTkM1eGpCRC1sZWNMcjhJQnV6UlQyN2ZTVzNR",
-   "title": "Health Committee welcomes NAO investigation into UK-US pharma deal",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUjI2YmRMTVpnNTJTcFY4ck9sY29DVElKUndybUs0Skt3TExMdFRQMmJ1S2FyV29xSXE3SHhvYjB1bzlVeG1iTlJmQjRSaVNvWE5BeWdzaWV5eFJEbzdibU1mZUNmZV91YlNRZDZOTGxWVlRzd28ya1NwTnRlWVBWMDRIcE9sbFpfN2k1MXFUbHBndmtDNHV5MVVUT0Q4d3h0Q0lxTWFlWXR4TXlUTUozODlkZW1yblRqUG9neFpzVE1hMC1PTklVbl9yQTJkSUxOQTZkTkM1eGpCRC1sZWNMcjhJQnV6UlQyN2ZTVzNR?oc=5",
-   "published_at": "2026-11-04T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 81,
-   "_part": "news"
-  },
-  {
-   "item_id": "cmt_news_135_A0TDJuaHZlb0J0QmppRnFOWXBVQTBDQXFJN2NpQQ",
-   "title": "Cosmetics regulation \"confusing mess\" that has failed to adapt to newer products like fillers, MPs warn",
-   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRWZKOUVZWGprdlExRnBKdmFDVDJHM1paOWUtMWJpYkxPclZtSm84clpmUWp1aF9BZnBfMDY0OV96TnFUWFNzTzUzVnM0WXlOcExWYWxwZHpCNHUzbVphd1FNdWlzY1lKSXFWZktaMDhWREQtUDlLTEVjY25aS2tPNjVKN3lsWU1ZQlJIOVJxbzJWS0VwUkdnUU9PNk5uN2NQZUNlN3FsLUpsNXVZZzVyLWVmeHpRaFQtNVk1VnFsMzhZUi1KWDhsNUE1MzlnbFJ2bTg5R3hhcS1tYmxnWXRPNVE4QmZmd0FBVHBHRzZ4dS04RmREUFRGa21wZUl3ZkFVdkxyU3F6VFZzajA0TDJuaHZlb0J0QmppRnFOWXBVQTBDQXFJN2NpQQ?oc=5",
-   "published_at": "2026-11-04T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 135,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_55702",
@@ -2976,16 +2997,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 783,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_inq_9736",
-   "title": "New non-inquiry session: The transition from child to adult health and social care services",
-   "url": "https://committees.parliament.uk/work/9736/",
-   "published_at": "2026-04-14T00:00:00",
-   "summary": "Non-inquiry session",
-   "doc_type": "inquiry",
-   "committee_id": 81,
-   "_part": "inquiries"
   },
   {
    "item_id": "cmt_inq_9740",

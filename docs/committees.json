@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:15:44+00:00",
+ "generated_at": "2026-12-04T06:52:16+00:00",
  "committee_ids": [
   81,
   135,
@@ -121,11 +121,31 @@
    "title": "Formal meeting (oral evidence session): Non-Disclosure Agreements",
    "url": "https://committees.parliament.uk/event/28674/",
    "published_at": "2026-12-08T09:30:00",
-   "summary": "Room 16, Palace of Westminster",
+   "summary": "The Macmillan Room, Portcullis House",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 378,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_pub_55263",
+   "title": "Correspondence with Meta re. US court case, 24 September 2026",
+   "url": "https://committees.parliament.uk/publications/55263/documents/307061/default/",
+   "published_at": "2026-12-03T10:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 135,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56161",
+   "title": "Correspondence from Meta re. US court case, 15 October 2026",
+   "url": "https://committees.parliament.uk/publications/56161/documents/316609/default/",
+   "published_at": "2026-12-03T10:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 135,
+   "_part": "publications"
   },
   {
    "item_id": "cmt_pub_56164",
@@ -221,7 +241,7 @@
   },
   {
    "item_id": "cmt_pub_56138",
-   "title": "Letter from Gordon Brothers relating to an invite to appear before the Committee on 11 November, 5 November 2026",
+   "title": "Letter from the Gordon Brothers relating to an invitation to give evidence in front of the Committee, 5 November 2026",
    "url": "https://committees.parliament.uk/publications/56138/documents/316524/default/",
    "published_at": "2026-12-02T10:16:00",
    "summary": "Correspondence · Inquiry: Poundland",
@@ -448,16 +468,6 @@
    "_part": "inquiries"
   },
   {
-   "item_id": "cmt_news_378_ejlkcDdpd3VzZkxvaHJKckRFWG15ZE9EU1FlbXVB",
-   "title": "Protecting built heritage: DCMS Committee publishes additional government response to report",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOZ3pXZXZLeEFteGdjY2ZESHVMZTNsYTRmN2V5TEo2NUR2Y3JlYVZQUHJwQ3JHM0RyYmdMY2FBVnBCZkhLV3lFd0QwRzBZWkxIbjlpSTA2Um1tSGNjdDBITXpoMVRhWUtUdXRZSEV0c0dhUHg2ZTdabThrMzlkWEtmUFI3OGxNNDM4R0tGNzhtUWV1d2w1d1l3M0lFeXdUUmxkRW9oQkUyZUIybGNGaVdSTHdONF9pbi1GdGZfNjVzMlVjNDlwYnVPVGJNNXI4NEVYTGo2ZGptSFkwUlhCN0RBQTBZMjVXRG1fUTVZZU45WlpfaGJxQ2FTSFp3VUFuS0REejlkcDdpd3VzZkxvaHJKckRFWG15ZE9EU1FlbXVB?oc=5",
-   "published_at": "2026-11-27T15:02:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 378,
-   "_part": "news"
-  },
-  {
    "item_id": "cmt_news_135_TnJDR1piOTNhbWF3OURBenp6VnZoZWhEZHBFSDI2",
    "title": "Chair comment – Department for Work and Pensions Cyber Incident",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbktLMnFxODh2VlJFT0draURrd3gzY3RoQXFBejJGWmt2MnNIOFlCTWJRWHVES2hRd2ZlT2JOY3lpaVJpM2V6TlNUaG5paXhTVUJpcHJEMDYxcG5Eb1NJVHdtLWlwQnQ2V2VTbTFGWUZfYzlOUlFjS0RaT0JrZzNpRGQ2TU1XVXMtUGxxSEpPLVpaNTd3YVA3V0RTUmw2clBCbGVFQ0lldE9mS2VwMGZGMk4xanUxNDdILUUzT1NXVDNqUFpPQ0cwSW5kYndEb2ZrQmdzNG92TnJDR1piOTNhbWF3OURBenp6VnZoZWhEZHBFSDI2?oc=5",
@@ -488,13 +498,13 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_news_135_83MElDVkQ1VlgtOUdHZFpxMTNzTW8wSlFTa2JHTQ",
-   "title": "Professor Christopher Smith endorsed as Executive Chair of Research England",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQS3pjc0pNYzdqNFRBN0lDdFVCM18xYWhQbEVyZE5nODhEeE1LQlhUd2t0a0wwUUZiNUlUZlJnamF0WHRiaHctX3BPeFJqSVRQSjF3ZlVmZzNsaXFVOXhHNEdubHNkSWJJRUt5SkVTZU4ySGRyb0pLUGtCOVdmQmQxbWhkUVZBcUJmUnZ3VzhWYUJDTWR1Um5NZWNvdWVaLWZZMkZ3OTdtLUFWeE5qdlQxbGpxSFFtSnNIVDlLTVF2VVBoWk9ObXFzREtMRHpPR0ZMQXpsNmp1LTgtMVRNTV8xQ0NxMy11NU9yeE83MElDVkQ1VlgtOUdHZFpxMTNzTW8wSlFTa2JHTQ?oc=5",
-   "published_at": "2026-11-27T09:17:31+00:00",
+   "item_id": "cmt_news_81_aWllLbnVBOTU4VHlNbzJzUWVWRVNnQmJoWEdER2s",
+   "title": "MPs call for hospital bed occupancy target and plan to end corridor care for children",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQc2dVZGk5THpCWnVwVEdmcExNdTg1Y0oxVjZmMUN5LVJSSHN2S0wzaEFCRC1JRXFFQkZwcHptSzgzeGlpWW5PejdxMzdWRHNXR1VGdWdvalNhOWI3YVlWbzFGTWdRSUJucS1GU3Z4VUVGY2l1OE1YQmFUa2hzY2Fndm16T29KbU5qb3VGbEM1WVJKQnRNUXhialREYTAtVzQwM1dmVmxKdEdFOUctaFlJZ0ZGNG85Z0pDb3hCZ1ZfUU9DUktDZkJ1Ym9sOS10cTZsM28zUGFxZno1YTFpbFlzTHBaLUYwZFV3SlpaWllLbnVBOTU4VHlNbzJzUWVWRVNnQmJoWEdER2s?oc=5",
+   "published_at": "2026-11-27T09:36:43+00:00",
    "summary": "",
    "doc_type": "committee news",
-   "committee_id": 135,
+   "committee_id": 81,
    "_part": "news"
   },
   {
@@ -686,6 +696,16 @@
    "doc_type": "committee correspondence",
    "committee_id": 378,
    "_part": "publications"
+  },
+  {
+   "item_id": "cmt_news_365_jUjl4ZWd0Z3RFRVJvOWJjdXlhUTJURjlZSHZ4T3c",
+   "title": "Business, Innovation, Science and Trade Committee write to Poundland owners Gordon Brothers",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOakxpMlJ2bXo1emdJbEV5bHFpZ0ZUa2FlT01WQlpYS09CUE9YWWVRMGNnR0RWYjFpWWUwRXMxZ2R6cjNZYk1LNzFSWUNKZXl3OGwwbFFkQjdHUXRrNldfdlh3NHYtQUNnSUVIT1BfZERfV0FNRWF5RFl2MUc1WUQtZXVDS1pEai1KQmwxSDRndkI4ZjE0OEJEdFRpbTNCakNaX0J3WWotdktVOWxBek04NWNTcUpWZU5VUEF0QUdYVUUya2JCdFl4LWdJYllXc2E2Y1dNSWdGcFFsVTZvVklDckJFdGY1QUNpNHZoRktzSU5HV2NTNV9FSS1abjZZRHRzZkt0Vk1jUjl4ZWd0Z3RFRVJvOWJjdXlhUTJURjlZSHZ4T3c?oc=5",
+   "published_at": "2026-11-25T08:00:00+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 365,
+   "_part": "news"
   },
   {
    "item_id": "cmt_news_378_xTUFpMTR3Q21Qc2NSYTJ5UlF1bDRISGc0dWhMNFU",
@@ -901,7 +921,7 @@
    "item_id": "cmt_news_81_toQkc0ck5naTEzRXQxdUFxR25tSFI2VGI2ZEZKUQ",
    "title": "Plan needed to cut red tape and deliver GP practices for neighbourhood health vision, MPs tell government",
    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVHNaVWdYSHVmVVVfdThGX2tCRzFpUEtuR3RuMndHODNpR1lwYnJUYW1OaVFJdUNONFBhX0hxQnAzS0E3VTNOeE82T2lTUE1ERUpNZmZuVGpPTm5NTm15VDRrTHV3aS1XZmZrSlVTN2diT2ZrM1FaZS1VVTBMUmRXcU04WEk0OERSTXlTTmRuSDhYZWNIYVpNZUlveDd3QlEybU40SmVNUUVfZkxnMWs1eUp0TndxdkpFY3N0X0FaeTJXQ1p1a1pXbUJQZkI2VmVGdTdiUXdCVjZxelBBTWg0T1NrdnhLUll3N1VnQko1b3NFX0c4czdCakZDUERkajNOQ3JwRktoQkc0ck5naTEzRXQxdUFxR25tSFI2VGI2ZEZKUQ?oc=5",
-   "published_at": "2026-11-20T09:48:44+00:00",
+   "published_at": "2026-11-20T08:00:00+00:00",
    "summary": "",
    "doc_type": "committee news",
    "committee_id": 81,
@@ -1648,16 +1668,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_news_365_xQcmV1eUkzWnhsN3BFb0t4NmdVQzQ3OU8wOHJMdw",
-   "title": "TikTok, Amazon and John Lewis decline to appear before MPs ahead of Black Friday",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQd0ptTlptdXRMWk5sazR4ZFNreEZ1SjlzTWF0QzdVV1FYZUpMa0F6TGhteHVHRktPdTh2YVVfN1Q2Rlp0eDBZRTZueW1mZFl4SmczZmc2cjFOUXRMcGRPU0xDQzRnczhYOTBtZlEtQ2ZKYlNwMVJUNzc4OWNDdGNmZ25NQkhsUjVqVlk1UTJJblhsWDRUN2VocFgtRWlvWVFaYThhVGJ6TkdwN0pfQzZ0UjBmdjJlNXRHRkJCOXBKMm1vbGtlLUlVYzZWWmlJOThjd1VsMUV1OWdVcHpXazlsWTdQRjRTS2NUeFU0c0p1aHVsRF9vMHYtaExQcmV1eUkzWnhsN3BFb0t4NmdVQzQ3OU8wOHJMdw?oc=5",
-   "published_at": "2026-11-03T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 365,
-   "_part": "news"
-  },
-  {
    "item_id": "cmt_pub_55626",
    "title": "Correspondence from the Chief Executive of the FCA to Chair on response to letter on Budget security and market sensitivity, dated 2 November 2026",
    "url": "https://committees.parliament.uk/publications/55626/documents/309253/default/",
@@ -1868,16 +1878,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55469",
-   "title": "Correspondence from PUS for Health innovation, DHSC, re Rewiring the state government response, the NHS and Federated Data Platform, 19 October 2026",
-   "url": "https://committees.parliament.uk/publications/55469/documents/307865/default/",
-   "published_at": "2026-10-21T16:44:00",
-   "summary": "Correspondence · Inquiry: Digital centre of government",
-   "doc_type": "committee correspondence",
-   "committee_id": 135,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_pub_55432",
    "title": "Correspondence from the Chair to the Governor of the Bank of England and Chief Executive of the FCA on Critical Third Parties regime and Google Cloud service disruptions, dated 20 October 2026",
    "url": "https://committees.parliament.uk/publications/55432/documents/307662/default/",
@@ -1936,16 +1936,6 @@
    "doc_type": "inquiry",
    "committee_id": 365,
    "_part": "inquiries"
-  },
-  {
-   "item_id": "cmt_pub_55233",
-   "title": "4th Report - Under the microscope",
-   "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmsctech/64/report.html",
-   "published_at": "2026-10-15T00:01:00",
-   "summary": "Report · Inquiry: Under the microscope",
-   "doc_type": "committee report",
-   "committee_id": 135,
-   "_part": "publications"
   },
   {
    "item_id": "cmt_pub_55301",

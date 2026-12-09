@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:22:29+00:00",
+ "generated_at": "2026-12-09T20:57:56+00:00",
  "committee_ids": [
   81,
   135,
@@ -29,14 +29,36 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_ev_29058",
+   "title": "Work of the Financial Conduct Authority",
+   "url": "https://committees.parliament.uk/event/29058/",
+   "published_at": "2026-12-16T14:00:00",
+   "summary": "The Grimond Room, Portcullis House · Work of the Financial Conduct Authority",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 158,
+   "_part": "events"
+  },
+  {
    "item_id": "cmt_ev_28708",
    "title": "Formal meeting (oral evidence session): Children’s social care",
    "url": "https://committees.parliament.uk/event/28708/",
    "published_at": "2026-12-16T11:00:00",
-   "summary": "To be Confirmed",
+   "summary": "Room 2, Palace of Westminster",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 430,
+   "_part": "events"
+  },
+  {
+   "item_id": "cmt_ev_28420",
+   "title": "Formal meeting (oral evidence session): Low-energy computing",
+   "url": "https://committees.parliament.uk/event/28420/",
+   "published_at": "2026-12-16T09:00:00",
+   "summary": "Room 8, Palace of Westminster",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 135,
    "_part": "events"
   },
   {
@@ -44,7 +66,7 @@
    "title": "Formal meeting (oral evidence session): Employment rights",
    "url": "https://committees.parliament.uk/event/29055/",
    "published_at": "2026-12-15T14:00:00",
-   "summary": "TBC",
+   "summary": "The Wilson Room, Portcullis House",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 365,
@@ -55,10 +77,32 @@
    "title": "Formal meeting (oral evidence session): Future of UK compute in the age of AI",
    "url": "https://committees.parliament.uk/event/29038/",
    "published_at": "2026-12-15T10:00:00",
-   "summary": "To be confirmed",
+   "summary": "Room 2, Palace of Westminster",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 193,
+   "_part": "events"
+  },
+  {
+   "item_id": "cmt_ev_29057",
+   "title": "Appointment hearing: Daniel E. Pinto to the Bank of England's Financial Policy Committee",
+   "url": "https://committees.parliament.uk/event/29057/",
+   "published_at": "2026-12-15T09:30:00",
+   "summary": "The Thatcher Room, Portcullis House · Appointment of Daniel E. Pinto to the Bank of England's Financial Policy Committee",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 158,
+   "_part": "events"
+  },
+  {
+   "item_id": "cmt_ev_28744",
+   "title": "Formal meeting (oral evidence session): National Youth Strategy: One year on",
+   "url": "https://committees.parliament.uk/event/28744/",
+   "published_at": "2026-12-15T09:30:00",
+   "summary": "Room 16, Palace of Westminster",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 378,
    "_part": "events"
   },
   {
@@ -93,6 +137,66 @@
    "_is_event": true,
    "committee_id": 170,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_pub_56274",
+   "title": "Letter to the Chief Executive of JCB relating to trade sanction allegations, 8 December 2026",
+   "url": "https://committees.parliament.uk/publications/56274/documents/317201/default/",
+   "published_at": "2026-12-08T19:25:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 365,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56270",
+   "title": "Letter to the Department relating to JCB and trade sanctions, 8 December 2026",
+   "url": "https://committees.parliament.uk/publications/56270/documents/317202/default/",
+   "published_at": "2026-12-08T19:15:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 365,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56272",
+   "title": "Letter to the Department relating to JCB and trade sanctions, 8 December 2026",
+   "url": "https://committees.parliament.uk/publications/56272/documents/317199/default/",
+   "published_at": "2026-12-08T19:05:00",
+   "summary": "Correspondence · Inquiry: The UK's trade sanctions regime",
+   "doc_type": "committee correspondence",
+   "committee_id": 783,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56273",
+   "title": "Letter to the Chief Executive of JCB relating to trade sanction allegations, 8 December 2026",
+   "url": "https://committees.parliament.uk/publications/56273/documents/317200/default/",
+   "published_at": "2026-12-08T19:05:00",
+   "summary": "Correspondence · Inquiry: The UK's trade sanctions regime",
+   "doc_type": "committee correspondence",
+   "committee_id": 783,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56319",
+   "title": "Letter from Chris McDonald MP, Minister for Science, Innovation and Investment, Department for Business, Innovation, Science and Trade and Department of Health & Social Care",
+   "url": "https://committees.parliament.uk/publications/56319/documents/317385/default/",
+   "published_at": "2026-12-08T17:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 193,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56286",
+   "title": "Letter from the Chair to Stephanie Peacock MP, Minister for Sport, Tourism, Place and Digital Government, regarding tax treatment of image rights for women’s football NYP, 8 December 2026",
+   "url": "https://committees.parliament.uk/publications/56286/documents/317231/default/",
+   "published_at": "2026-12-08T17:00:00",
+   "summary": "Correspondence · Inquiry: The work of the Department for Digital, Culture, Media and Sport",
+   "doc_type": "committee correspondence",
+   "committee_id": 378,
+   "_part": "publications"
   },
   {
    "item_id": "cmt_pub_56263",
@@ -319,6 +423,16 @@
    "doc_type": "committee correspondence",
    "committee_id": 158,
    "_part": "publications"
+  },
+  {
+   "item_id": "cmt_inq_10191",
+   "title": "New pre-appointment hearing: Appointment of Daniel E. Pinto to the Bank of England's Financial Policy Committee",
+   "url": "https://committees.parliament.uk/work/10191/",
+   "published_at": "2026-12-08T00:00:00",
+   "summary": "Pre-appointment hearing",
+   "doc_type": "inquiry",
+   "committee_id": 158,
+   "_part": "inquiries"
   },
   {
    "item_id": "cmt_news_378_dk96dkpKdDYwNktGNHFWajdHX0tod1lUWVBaNkRn",
@@ -595,39 +709,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_ev_28795",
-   "title": "Formal meeting (oral evidence session): Tax reform",
-   "url": "https://committees.parliament.uk/event/28795/",
-   "published_at": "2026-12-01T15:00:00",
-   "summary": "Room 2, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 175,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_28943",
-   "title": "Formal meeting (oral evidence session): UK trade with the EU",
-   "url": "https://committees.parliament.uk/event/28943/",
-   "published_at": "2026-12-01T14:00:00",
-   "summary": "Room 8, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 365,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_28895",
-   "title": "Private Discussion",
-   "url": "https://committees.parliament.uk/event/28895/",
-   "published_at": "2026-12-01T12:00:00",
-   "summary": "Room 5, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 81,
-   "_part": "events"
-  },
-  {
    "item_id": "cmt_pub_56100",
    "title": "Correspondence from the Financial Conduct Authority to the Chair, relating to follow up to the evidence session on 13 October, dated 25 November 2026",
    "url": "https://committees.parliament.uk/publications/56100/documents/316421/default/",
@@ -646,17 +727,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 378,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_ev_28891",
-   "title": "Formal meeting (oral evidence session): Future of UK compute in the age of AI",
-   "url": "https://committees.parliament.uk/event/28891/",
-   "published_at": "2026-12-01T10:00:00",
-   "summary": "Room 3, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 193,
-   "_part": "events"
   },
   {
    "item_id": "cmt_pub_56106",
@@ -687,17 +757,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 378,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_ev_28894",
-   "title": "Work of the Prudential Regulation Authority",
-   "url": "https://committees.parliament.uk/event/28894/",
-   "published_at": "2026-12-01T09:30:00",
-   "summary": "The Wilson Room, Portcullis House · Work of the Prudential Regulation Authority",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 158,
-   "_part": "events"
   },
   {
    "item_id": "cmt_inq_10172",
@@ -1030,26 +1089,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55985",
-   "title": "Letter from UK Steel relating to the UK steel industry and trade measures, 17 November 2026",
-   "url": "https://committees.parliament.uk/publications/55985/documents/315727/default/",
-   "published_at": "2026-11-24T17:00:00",
-   "summary": "Correspondence · Inquiry: Industrial Strategy",
-   "doc_type": "committee correspondence",
-   "committee_id": 365,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55986",
-   "title": "Letter from the British Business Bank relating to further information requested by the Committee following its session on 27 October on entrepreneurship, 18 October 2026",
-   "url": "https://committees.parliament.uk/publications/55986/documents/315728/default/",
-   "published_at": "2026-11-24T17:00:00",
-   "summary": "Correspondence · Inquiry: Entrepreneurship and business",
-   "doc_type": "committee correspondence",
-   "committee_id": 365,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_pub_55969",
    "title": "Letter from Rt Hon Lisa Nandy MP, Secretary of State for Digital, Culture, Media and Sport, regarding the Ticket Tout Ban Bill, 20 November 2026",
    "url": "https://committees.parliament.uk/publications/55969/documents/315682/default/",
@@ -1360,16 +1399,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55779",
-   "title": "Letter from Cristina Nicolotti Squires, Group Director, Broadcasting & Media, Ofcom, regarding Married at First Sight UK, 10 November 2026",
-   "url": "https://committees.parliament.uk/publications/55779/documents/312293/default/",
-   "published_at": "2026-11-11T11:50:00",
-   "summary": "Correspondence · Inquiry: The work of Channel 4",
-   "doc_type": "committee correspondence",
-   "committee_id": 378,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_news_517_FVWThEM3dHYm9JTmZpRFJXWFJTUUNFbTh6THZIRQ",
    "title": "Government must move at pace to be ready for military action in 1,000 days",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNV2QwX1owQ05aUC1nMmwyN0RqRk9GVkNPNWotTUtGYzBBV0w3VktGMlh4OGhuRlhWb09aQk9veUM2VjkzOGNMRWh5U3lTQ0luQldDUTMyYnhqSG1HR2llRVZJMXBsZHBZcnRyTWd2WWtHaUhrZ2ZoZTBoWkRKWG9XWTJXbkRXbmlBOFQteEJweGt1dWdNbnFoRVd5R2FEUFVGVlowQjFob0tEZTdRVTk4b0xsa1lFOWhQS0tfbkV4bHItZlduNGwzUnY0NEt5OF96UHJPSVdBWVlOWW01YlFVWThEM3dHYm9JTmZpRFJXWFJTUUNFbTh6THZIRQ?oc=5",
@@ -1468,26 +1497,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 158,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_81_V2FUQk1WVndadVZIdGt4ZWR6X1BFYXFac3d1RFR3",
-   "title": "Primodos: MPs to examine government’s stance on redress to families",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR0VVM2NnU01maEVlbEZEdVRIei1XTlVoakE0clp0Y1luZGVlMWdnX0s2SkFSVkxfYTZUaFVuSFVuSnYxdTVsc0R1V3pOaEFIUjdmRVQycmNPdGVOdTZFR1I0Sy1uWXJrSXBSdHhDWUhVU0pGTTBqSHRqcTFmcGJCUXFSQnI2X3ZyNTdRcmRFOFEtLWMwaF9XWTZTUV9tRXppYXN5Vmp1U3FaOElNUUt3TWp5ZEFqSW5uanVJcDFOaVFrQnN3cFpVUzRxWDUwdkdFV2FUQk1WVndadVZIdGt4ZWR6X1BFYXFac3d1RFR3?oc=5",
-   "published_at": "2026-11-09T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 81,
-   "_part": "news"
-  },
-  {
-   "item_id": "cmt_news_365_RU0JYUkpYcXk2UmJPbTZOaGRDVmVjYVpWOHB1eDg",
-   "title": "Government will legislate on forced labour in supply chains after BIST reports",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNcUxBZHdZc19YZUxHODdyVEpWZmVxaG0wVXVXUm1ubXFZS2xwdGcxb0tEUlk4cXFicTktb1N4YkkybkZfNmQ5LUJTWkRGemE1Tk1mdVBQTTNxbWdHbzhqNjJ0YWhYanRiNkdpR2NJYU8xOXlJTkItZ204cXIzNzJCZEhuRzEtRGk4UHdDWFFnRzJCV3U0Y2FWc3ZfX2dja1ktZXpzRUgzRVBTLTVwNFlYakVOeU1GYV91MExiUWJYSks0TUhnMU0yRmQwVHFqb2pHMXlrSlU0UjJZc2dQTzBpMXlRSjV4LS02OWNNdzEza0pHeUFWSG5RU0JYUkpYcXk2UmJPbTZOaGRDVmVjYVpWOHB1eDg?oc=5",
-   "published_at": "2026-11-09T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 365,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_55738",
@@ -2690,16 +2699,6 @@
    "_part": "inquiries"
   },
   {
-   "item_id": "cmt_inq_9809",
-   "title": "New non-inquiry session: Defence spending and finance",
-   "url": "https://committees.parliament.uk/work/9809/",
-   "published_at": "2026-06-03T00:00:00",
-   "summary": "Non-inquiry session",
-   "doc_type": "inquiry",
-   "committee_id": 158,
-   "_part": "inquiries"
-  },
-  {
    "item_id": "cmt_inq_9823",
    "title": "New inquiry: The relationship between the Government and the defence industry",
    "url": "https://committees.parliament.uk/work/9823/",
@@ -3204,26 +3203,6 @@
    "title": "Letter to the Minister of State for Trade relating to the export licence granted to Cygnet Texkimp, 9 February 2026",
    "url": "https://committees.parliament.uk/publications/51805/documents/287389/default/",
    "published_at": "2026-02-24T17:30:00",
-   "summary": "Correspondence · Inquiry: The UK's trade sanctions regime",
-   "doc_type": "committee correspondence",
-   "committee_id": 783,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_51801",
-   "title": "Letter to the Minister of State for Trade, Foreign Office and HM Revenue and Customs relating to trade with Israeli settlements, 12 February 2026",
-   "url": "https://committees.parliament.uk/publications/51801/documents/287374/default/",
-   "published_at": "2026-02-24T16:40:00",
-   "summary": "Correspondence · Inquiry: The UK's trade sanctions regime",
-   "doc_type": "committee correspondence",
-   "committee_id": 783,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_51800",
-   "title": "Letter from the Minister of State for Trade relating to Russia’s oil trade and use of crypto-assets, 16 February 2026",
-   "url": "https://committees.parliament.uk/publications/51800/documents/287370/default/",
-   "published_at": "2026-02-24T16:35:00",
    "summary": "Correspondence · Inquiry: The UK's trade sanctions regime",
    "doc_type": "committee correspondence",
    "committee_id": 783,
@@ -3978,16 +3957,6 @@
    "doc_type": "inquiry",
    "committee_id": 175,
    "_part": "inquiries"
-  },
-  {
-   "item_id": "cmt_pub_47094",
-   "title": "Minister of State for Science, Research and Innovation response to Don’t fail to scale: seizing the opportunity of engineering biology",
-   "url": "https://committees.parliament.uk/publications/47094/documents/243826/default/",
-   "published_at": "2025-03-17T12:00:00",
-   "summary": "Government Response",
-   "doc_type": "government_response",
-   "committee_id": 193,
-   "_part": "publications"
   },
   {
    "item_id": "cmt_inq_9010",

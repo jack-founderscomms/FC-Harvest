@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:42:28+00:00",
+ "generated_at": "2026-12-11T23:32:55+00:00",
  "committee_ids": [
   81,
   135,
@@ -148,6 +148,36 @@
    "_is_event": true,
    "committee_id": 378,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_news_365_pUbjltVWhHMzhJYjlzY2N1M21rbTltRnJqdkxFZw",
+   "title": "Cuts to postal services on the cards as Royal Mail recovery plan slips",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPRG5GZVVZa2VHZk1KeUtNZDlEdHhNOF9oZFJBck9jVEt1T2NiOG5CTmV1RFhoUXFlT2s3X0JpdDMzZ2ZRVFBTOHRsMllDQzhoSHpzeHlvQ0ZTSEhLOF9WQmNtS2dYN1hzX3dBMDFuM0FDQlR4NEJvS19rekdKVHFMa3dnWTJOSnRueG4xZDcyYkQ2X1dUOGFtT3VBenY1eE5BMVFpWG1CdmpXQ0RFVGRKLW1fQU9HZnJXQVBmbVZqTUdaUFJjdm9HWGwyelRrbUlyRGplQXV6eFhJZVU2aXdKUENXNTJhOGUtSkRmR0pUbjltVWhHMzhJYjlzY2N1M21rbTltRnJqdkxFZw?oc=5",
+   "published_at": "2026-12-11T10:00:25+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 365,
+   "_part": "news"
+  },
+  {
+   "item_id": "cmt_news_81_9JbWNYX21CVDc4cWZaRWxMTUpNV18xRVZjMEdZWQ",
+   "title": "MPs launch new inquiry into how NHS can help people return to work",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYkQ1TWlTMmc4TGZFYUhDV2l1dmUyd1E1RkxSRGNYc2NhRnZxakphU0FjRzN5eFdKVWtKNk55WDdaUExqelRQVUlnVHE2S3lWNlp0RWxFcEJpVndPQzVzZk8zODd3TS1CZWlSem12SU5KeXAzX2MxVElqSDJDNXVpbnV4UERseFQ4eTdzTDNoS1pzdGVoZU50YXYxNEp6ZEhKc0JXc2dPc0lnY2pzZEpaQ3BISVFCcVdOa2pBZ0NkSzVlNUdrX1FSTTVDTVZVNWVTTE9JbWNYX21CVDc4cWZaRWxMTUpNV18xRVZjMEdZWQ?oc=5",
+   "published_at": "2026-12-11T09:55:45+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 81,
+   "_part": "news"
+  },
+  {
+   "item_id": "cmt_inq_10197",
+   "title": "New inquiry: Health and Work Participation",
+   "url": "https://committees.parliament.uk/work/10197/",
+   "published_at": "2026-12-11T00:00:00",
+   "summary": "Inquiry · Call for evidence closes 2027-02-05",
+   "doc_type": "inquiry",
+   "committee_id": 81,
+   "_part": "inquiries"
   },
   {
    "item_id": "cmt_pub_56341",
@@ -559,16 +589,6 @@
    "_part": "inquiries"
   },
   {
-   "item_id": "cmt_news_378_dk96dkpKdDYwNktGNHFWajdHX0tod1lUWVBaNkRn",
-   "title": "MPs launch new inquiry examining UK’s video games sector",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVXFKTjdsOGlEUVdOWW5BWDUyMHB6djVwRU9fTHVUS25JZTRrMWp4SjRVMEg2VTRsN2ZGdkFJR3VCQWYxLUxodnRSZnRnczhBMFNvZWZaTHdBMjI4YzVDcnFjRzZGdWpXYkhuQ08tZERLMTlaSnE3cGZQMEoyX2lIa2FLR0d1bDdwbnhmYjNNV2JnU2xZTHlGOFk5blk2amY1bjQzbnRjb0JWdGlNTlZ0Y21XQUQ5a19XT2pKQXRwai1FazRhMDRuRWViUjkyaWlMdk96dkpKdDYwNktGNHFWajdHX0tod1lUWVBaNkRn?oc=5",
-   "published_at": "2026-12-07T10:56:28+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 378,
-   "_part": "news"
-  },
-  {
    "item_id": "cmt_pub_56184",
    "title": "Correspondence to Minister of State relating to Hospital Discharge for People Experiencing Homelessness evidence session on 18 Nov",
    "url": "https://committees.parliament.uk/publications/56184/documents/316944/default/",
@@ -837,6 +857,16 @@
    "doc_type": "inquiry",
    "committee_id": 158,
    "_part": "inquiries"
+  },
+  {
+   "item_id": "cmt_news_365_hFWkZnNS1xcUlmWTM2aEpHQ2VabG5QX0dpMlo0UQ",
+   "title": "\"Black Fraud-Day\": BIST Committee calls for new rules and enforcement to “identify and punish” retailers and scammers costing UK consumers billions each year",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNN3ZGUUVUTFVnUUczTXJZVnBYak1mSTdpMGE2V19TUVRXWnZTV084eDl1S1k2UXhGdGhMdFNMVTFqY0VSXy1MOExBa3ExbktJa2liMW9sdnFwbXRnc2REWjFCSTMzUjdMWmhfeHRZLXJzbFBKRWhZVGtYZFFpVlE3dXJSSFNuSC03S3h2VTFyYUlUZGV4RVFlWGM1VzBpX0lYcVQtY29rdTUyWGstMHBSUDBoT0RyUmxsQy1OdjZNNlJQODNFVEs0SXVzVVhOLWZEc1JUaWt4TktqYWh6WTFMVm82UERUa0NFTFdkeTVFbDlZWUVfazREenVjeFdzZWRNS1A0NmhiUmRKNXRNaDV2blh0R0ZiSG1WMTVCaC0tTERaRDd3NXFQNUhoYWoyb1FONkwxTmRCZl8yeEVOVE5TRFdWRFduM1YzQllCTGtYbnNTOWtjRXFrSGhFWkZnNS1xcUlmWTM2aEpHQ2VabG5QX0dpMlo0UQ?oc=5",
+   "published_at": "2026-11-27T13:39:27+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 365,
+   "_part": "news"
   },
   {
    "item_id": "cmt_pub_56062",
@@ -1467,16 +1497,6 @@
    "doc_type": "government_response",
    "committee_id": 430,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_517_FVWThEM3dHYm9JTmZpRFJXWFJTUUNFbTh6THZIRQ",
-   "title": "Government must move at pace to be ready for military action in 1,000 days",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNV2QwX1owQ05aUC1nMmwyN0RqRk9GVkNPNWotTUtGYzBBV0w3VktGMlh4OGhuRlhWb09aQk9veUM2VjkzOGNMRWh5U3lTQ0luQldDUTMyYnhqSG1HR2llRVZJMXBsZHBZcnRyTWd2WWtHaUhrZ2ZoZTBoWkRKWG9XWTJXbkRXbmlBOFQteEJweGt1dWdNbnFoRVd5R2FEUFVGVlowQjFob0tEZTdRVTk4b0xsa1lFOWhQS0tfbkV4bHItZlduNGwzUnY0NEt5OF96UHJPSVdBWVlOWW01YlFVWThEM3dHYm9JTmZpRFJXWFJTUUNFbTh6THZIRQ?oc=5",
-   "published_at": "2026-11-11T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 517,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_55754",
@@ -2757,16 +2777,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 430,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_inq_9799",
-   "title": "New inquiry: Health Bill",
-   "url": "https://committees.parliament.uk/work/9799/",
-   "published_at": "2026-05-19T00:00:00",
-   "summary": "Inquiry",
-   "doc_type": "inquiry",
-   "committee_id": 81,
-   "_part": "inquiries"
   },
   {
    "item_id": "cmt_pub_53047",

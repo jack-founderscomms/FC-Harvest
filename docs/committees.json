@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:32:55+00:00",
+ "generated_at": "2026-12-15T01:37:30+00:00",
  "committee_ids": [
   81,
   135,
@@ -48,6 +48,17 @@
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 170,
+   "_part": "events"
+  },
+  {
+   "item_id": "cmt_ev_29151",
+   "title": "Formal meeting (oral evidence session)",
+   "url": "https://committees.parliament.uk/event/29151/",
+   "published_at": "2027-01-05T11:00:00",
+   "summary": "to be confirmed · Foundational Chemicals and Materials",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 517,
    "_part": "events"
   },
   {
@@ -148,6 +159,36 @@
    "_is_event": true,
    "committee_id": 378,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_news_158_2SG9VX2o3R3NON0xfMDNZR0tKU0ozUVJrUHJvUDE",
+   "title": "Stablecoins, tokenisation and the 'digital pound': New inquiry on digital assets in financial services launches",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPcFpIRDY2QzBQdGo3Z29wRmE3aEpDYmViNnZFNTV5eVRNNjdBSnJFRUpQVUxqTm1VVWFVeDZUaUFIN0RtQWpmSGpWY05naTNqczh2MHF4NUtubHFqaUZQWWcwanVSQmt0MWFQbmgyVDBFNmxNRUdwT1kya3RMRFhTMmxMNXplNTcxZ3E3NFF2eFcwckxUOEF2N2hXM0dXd2ZQMFl1SV82TmY0cmNBNDdwLU1NSndSVm9rN3l4SUh2RHAzWVZiT2gtRnliUUd4QzR1STRlakRtMl9vbjdrUi1QbXdFVGRndUZ2ei1mNlpUY01hVER0aWE2SG9VX2o3R3NON0xfMDNZR0tKU0ozUVJrUHJvUDE?oc=5",
+   "published_at": "2026-12-14T21:45:00+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 158,
+   "_part": "news"
+  },
+  {
+   "item_id": "cmt_pub_56364",
+   "title": "Letter to the British Business Bank relating to the administration of Poundland, 14 December 2026",
+   "url": "https://committees.parliament.uk/publications/56364/documents/317751/default/",
+   "published_at": "2026-12-14T13:50:00",
+   "summary": "Correspondence · Inquiry: Poundland",
+   "doc_type": "committee correspondence",
+   "committee_id": 365,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_inq_10194",
+   "title": "New inquiry: Stablecoins, \"Britcoin\" and Tokenisation",
+   "url": "https://committees.parliament.uk/work/10194/",
+   "published_at": "2026-12-14T00:00:00",
+   "summary": "Inquiry · Call for evidence closes 2027-01-25",
+   "doc_type": "inquiry",
+   "committee_id": 158,
+   "_part": "inquiries"
   },
   {
    "item_id": "cmt_news_365_pUbjltVWhHMzhJYjlzY2N1M21rbTltRnJqdkxFZw",
@@ -589,6 +630,16 @@
    "_part": "inquiries"
   },
   {
+   "item_id": "cmt_news_378_dk96dkpKdDYwNktGNHFWajdHX0tod1lUWVBaNkRn",
+   "title": "MPs launch new inquiry examining UK’s video games sector",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVXFKTjdsOGlEUVdOWW5BWDUyMHB6djVwRU9fTHVUS25JZTRrMWp4SjRVMEg2VTRsN2ZGdkFJR3VCQWYxLUxodnRSZnRnczhBMFNvZWZaTHdBMjI4YzVDcnFjRzZGdWpXYkhuQ08tZERLMTlaSnE3cGZQMEoyX2lIa2FLR0d1bDdwbnhmYjNNV2JnU2xZTHlGOFk5blk2amY1bjQzbnRjb0JWdGlNTlZ0Y21XQUQ5a19XT2pKQXRwai1FazRhMDRuRWViUjkyaWlMdk96dkpKdDYwNktGNHFWajdHX0tod1lUWVBaNkRn?oc=5",
+   "published_at": "2026-12-07T10:56:28+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 378,
+   "_part": "news"
+  },
+  {
    "item_id": "cmt_pub_56184",
    "title": "Correspondence to Minister of State relating to Hospital Discharge for People Experiencing Homelessness evidence session on 18 Nov",
    "url": "https://committees.parliament.uk/publications/56184/documents/316944/default/",
@@ -859,16 +910,6 @@
    "_part": "inquiries"
   },
   {
-   "item_id": "cmt_news_365_hFWkZnNS1xcUlmWTM2aEpHQ2VabG5QX0dpMlo0UQ",
-   "title": "\"Black Fraud-Day\": BIST Committee calls for new rules and enforcement to “identify and punish” retailers and scammers costing UK consumers billions each year",
-   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNN3ZGUUVUTFVnUUczTXJZVnBYak1mSTdpMGE2V19TUVRXWnZTV084eDl1S1k2UXhGdGhMdFNMVTFqY0VSXy1MOExBa3ExbktJa2liMW9sdnFwbXRnc2REWjFCSTMzUjdMWmhfeHRZLXJzbFBKRWhZVGtYZFFpVlE3dXJSSFNuSC03S3h2VTFyYUlUZGV4RVFlWGM1VzBpX0lYcVQtY29rdTUyWGstMHBSUDBoT0RyUmxsQy1OdjZNNlJQODNFVEs0SXVzVVhOLWZEc1JUaWt4TktqYWh6WTFMVm82UERUa0NFTFdkeTVFbDlZWUVfazREenVjeFdzZWRNS1A0NmhiUmRKNXRNaDV2blh0R0ZiSG1WMTVCaC0tTERaRDd3NXFQNUhoYWoyb1FONkwxTmRCZl8yeEVOVE5TRFdWRFduM1YzQllCTGtYbnNTOWtjRXFrSGhFWkZnNS1xcUlmWTM2aEpHQ2VabG5QX0dpMlo0UQ?oc=5",
-   "published_at": "2026-11-27T13:39:27+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 365,
-   "_part": "news"
-  },
-  {
    "item_id": "cmt_pub_56062",
    "title": "Letter to Anthropic relating to the report from Model Evaluation & Threat Research (METR) on AI research and development at Anthropic, 27 November 2026",
    "url": "https://committees.parliament.uk/publications/56062/documents/316207/default/",
@@ -926,6 +967,36 @@
    "summary": "",
    "doc_type": "committee news",
    "committee_id": 135,
+   "_part": "news"
+  },
+  {
+   "item_id": "cmt_news_135_83MElDVkQ1VlgtOUdHZFpxMTNzTW8wSlFTa2JHTQ",
+   "title": "Professor Christopher Smith endorsed as Executive Chair of Research England",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQS3pjc0pNYzdqNFRBN0lDdFVCM18xYWhQbEVyZE5nODhEeE1LQlhUd2t0a0wwUUZiNUlUZlJnamF0WHRiaHctX3BPeFJqSVRQSjF3ZlVmZzNsaXFVOXhHNEdubHNkSWJJRUt5SkVTZU4ySGRyb0pLUGtCOVdmQmQxbWhkUVZBcUJmUnZ3VzhWYUJDTWR1Um5NZWNvdWVaLWZZMkZ3OTdtLUFWeE5qdlQxbGpxSFFtSnNIVDlLTVF2VVBoWk9ObXFzREtMRHpPR0ZMQXpsNmp1LTgtMVRNTV8xQ0NxMy11NU9yeE83MElDVkQ1VlgtOUdHZFpxMTNzTW8wSlFTa2JHTQ?oc=5",
+   "published_at": "2026-11-27T08:00:00+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 135,
+   "_part": "news"
+  },
+  {
+   "item_id": "cmt_news_365_hFWkZnNS1xcUlmWTM2aEpHQ2VabG5QX0dpMlo0UQ",
+   "title": "\"Black Fraud-Day\": BIST Committee calls for new rules and enforcement to “identify and punish” retailers and scammers costing UK consumers billions each year",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNN3ZGUUVUTFVnUUczTXJZVnBYak1mSTdpMGE2V19TUVRXWnZTV084eDl1S1k2UXhGdGhMdFNMVTFqY0VSXy1MOExBa3ExbktJa2liMW9sdnFwbXRnc2REWjFCSTMzUjdMWmhfeHRZLXJzbFBKRWhZVGtYZFFpVlE3dXJSSFNuSC03S3h2VTFyYUlUZGV4RVFlWGM1VzBpX0lYcVQtY29rdTUyWGstMHBSUDBoT0RyUmxsQy1OdjZNNlJQODNFVEs0SXVzVVhOLWZEc1JUaWt4TktqYWh6WTFMVm82UERUa0NFTFdkeTVFbDlZWUVfazREenVjeFdzZWRNS1A0NmhiUmRKNXRNaDV2blh0R0ZiSG1WMTVCaC0tTERaRDd3NXFQNUhoYWoyb1FONkwxTmRCZl8yeEVOVE5TRFdWRFduM1YzQllCTGtYbnNTOWtjRXFrSGhFWkZnNS1xcUlmWTM2aEpHQ2VabG5QX0dpMlo0UQ?oc=5",
+   "published_at": "2026-11-27T08:00:00+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 365,
+   "_part": "news"
+  },
+  {
+   "item_id": "cmt_news_378_ejlkcDdpd3VzZkxvaHJKckRFWG15ZE9EU1FlbXVB",
+   "title": "Protecting built heritage: DCMS Committee publishes additional government response to report",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOZ3pXZXZLeEFteGdjY2ZESHVMZTNsYTRmN2V5TEo2NUR2Y3JlYVZQUHJwQ3JHM0RyYmdMY2FBVnBCZkhLV3lFd0QwRzBZWkxIbjlpSTA2Um1tSGNjdDBITXpoMVRhWUtUdXRZSEV0c0dhUHg2ZTdabThrMzlkWEtmUFI3OGxNNDM4R0tGNzhtUWV1d2w1d1l3M0lFeXdUUmxkRW9oQkUyZUIybGNGaVdSTHdONF9pbi1GdGZfNjVzMlVjNDlwYnVPVGJNNXI4NEVYTGo2ZGptSFkwUlhCN0RBQTBZMjVXRG1fUTVZZU45WlpfaGJxQ2FTSFp3VUFuS0REejlkcDdpd3VzZkxvaHJKckRFWG15ZE9EU1FlbXVB?oc=5",
+   "published_at": "2026-11-27T08:00:00+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 378,
    "_part": "news"
   },
   {
@@ -1179,16 +1250,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55981",
-   "title": "Letter from the Minister of State for Trade relating to Melt and Pour Reporting Requirement for Steel, 16 November 2026",
-   "url": "https://committees.parliament.uk/publications/55981/documents/315723/default/",
-   "published_at": "2026-11-24T17:00:00",
-   "summary": "Correspondence · Inquiry: Industrial Strategy",
-   "doc_type": "committee correspondence",
-   "committee_id": 365,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_pub_55969",
    "title": "Letter from Rt Hon Lisa Nandy MP, Secretary of State for Digital, Culture, Media and Sport, regarding the Ticket Tout Ban Bill, 20 November 2026",
    "url": "https://committees.parliament.uk/publications/55969/documents/315682/default/",
@@ -1437,16 +1498,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 81,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_135_NDIzMTJ4LU9fS2RDd1pzN3FzeUpWMkFlZjJVc2p5",
-   "title": "Committee Chair comments on ongoing Microsoft Outlook outages",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTU1VcEhYbUNFLXRSWHRVRXJKMi1IUVZDY3hDYldWSERLQ2dyRW5Bb0p2SHN3YS1lN2dRYTdFTzBCUlc5bUZMR01fUUdsaGxGamJDbnJSV19sZjZibVl0SWVUdThqa29IVjNRZ3dqTURHWWZPSEs2ZUF2d0tXeU1Sa29JcDNfdm9UcklleTVRNU95WV9Ia2lSVjZ1SWFyYXpndkpSMHc1Q2J2TkV1STN4cHZjSC1ZS3dlcUNiYWVJLUJkZ0tkNG1yQnFMNGpyZkJWTFEwOE45NDIzMTJ4LU9fS2RDd1pzN3FzeUpWMkFlZjJVc2p5?oc=5",
-   "published_at": "2026-11-13T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 135,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_55826",
@@ -2722,16 +2773,6 @@
    "item_id": "cmt_inq_9846",
    "title": "New non-inquiry session: Consumer finance",
    "url": "https://committees.parliament.uk/work/9846/",
-   "published_at": "2026-06-15T00:00:00",
-   "summary": "Non-inquiry session",
-   "doc_type": "inquiry",
-   "committee_id": 158,
-   "_part": "inquiries"
-  },
-  {
-   "item_id": "cmt_inq_9844",
-   "title": "New non-inquiry session: Work of the National Infrastructure and Service Transformation Authority",
-   "url": "https://committees.parliament.uk/work/9844/",
    "published_at": "2026-06-15T00:00:00",
    "summary": "Non-inquiry session",
    "doc_type": "inquiry",

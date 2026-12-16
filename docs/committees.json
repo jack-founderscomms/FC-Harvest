@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:21:28+00:00",
+ "generated_at": "2026-12-16T17:14:32+00:00",
  "committee_ids": [
   81,
   135,
@@ -51,6 +51,17 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_ev_29119",
+   "title": "Formal meeting (oral evidence session)",
+   "url": "https://committees.parliament.uk/event/29119/",
+   "published_at": "2027-01-05T14:00:00",
+   "summary": "TBC",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 365,
+   "_part": "events"
+  },
+  {
    "item_id": "cmt_ev_29151",
    "title": "Formal meeting (oral evidence session)",
    "url": "https://committees.parliament.uk/event/29151/",
@@ -60,6 +71,86 @@
    "_is_event": true,
    "committee_id": 517,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_news_158_V1lkR1NiU2wycTJ3R1l1NXFQZ21fcl96OFZuRGlV",
+   "title": "Report on new appointee to Bank of England FPC published",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0lpMVMyUXdMZ1pxSzhzQkI5RHpmQVNCM1hBYXFpblBvbkVIYmZlNTlOTUtMbXd3MXBHUE1GV1J3R3p0TmlBa083UnlVNFVVRHdrQVFqdmw1ZV8tbjJmRGZta0o2Z0hsbjhfZlY0THBjS0FjRGJyNC0ya0V2X2hKZTRaSHhDcWNWMzhoMGxyb3Rqd2Znb3V5WXdIZlNVanBBY3RhS1E3ZFRoWTVHY24tZDVkV1lkR1NiU2wycTJ3R1l1NXFQZ21fcl96OFZuRGlV?oc=5",
+   "published_at": "2026-12-16T15:39:52+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 158,
+   "_part": "news"
+  },
+  {
+   "item_id": "cmt_pub_56458",
+   "title": "Letter from Rt Hon Lisa Nandy MP Secretary of State for Digital, Culture, Media and Sport regarding Government response to the Committee's report on the BBC Royal Charter Review, 16 December 2026",
+   "url": "https://committees.parliament.uk/publications/56458/documents/318283/default/",
+   "published_at": "2026-12-16T15:31:00",
+   "summary": "Correspondence · Inquiry: BBC Royal Charter Review",
+   "doc_type": "committee correspondence",
+   "committee_id": 378,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_news_378_WFJyRGFpVGVxemFYWklXUDlrTnkxNmJsSTUyb01R",
+   "title": "Resale of Tickets Bill introduced to Parliament: Comment from DCMS Committee Chair Dame Caroline Dinenage MP",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPUnBNTXdlRXBfQjh2Y3BFWFZyUGxyTEE0R1NHLUpsRUNZSk1tQTZzaE4yOE1qR0VmS1E1Rk1OcnFUUUZXdnhsTmR0Mk5udWtEcGNtVVVmd04wYmhpVEZlZnU2NUttZkNlWkxfRWxILW5ZOVJuZlVMOXpEbzN1QTRDQVh2bS1SMGJpOHJranBCWVlzajZObWJkR3hMQ09DcmdLb2VyVERSNEZCV3BPY0dCMjBYbFpkY3MyTnR4SEpLZ2NKMHhSb2JIMGhvUjI3SWg0OHNXUFVHWkJVemU4WXN3dWdQUHBIZHAzRF9Zd2N1UzVJU2EwU01JMnI2TVpSR2dvRHhTMk5LNkdRTUpYSUZjZHEyQmU3WFJyRGFpVGVxemFYWklXUDlrTnkxNmJsSTUyb01R?oc=5",
+   "published_at": "2026-12-16T14:36:48+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 378,
+   "_part": "news"
+  },
+  {
+   "item_id": "cmt_pub_56220",
+   "title": "Correspondence from the Professional Standards Authority – Mann Review implementation",
+   "url": "https://committees.parliament.uk/publications/56220/documents/317045/default/",
+   "published_at": "2026-12-16T14:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 81,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56221",
+   "title": "Correspondence from Medical Practitioner Tribunal Service – MPTS guidance",
+   "url": "https://committees.parliament.uk/publications/56221/documents/317046/default/",
+   "published_at": "2026-12-16T14:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 81,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56431",
+   "title": "Correspondence from Donna Ockenden - Corrections to 15 July 2026 Transcript",
+   "url": "https://committees.parliament.uk/publications/56431/documents/318013/default/",
+   "published_at": "2026-12-16T14:00:00",
+   "summary": "Correspondence · Inquiry: Maternity Reviews",
+   "doc_type": "committee correspondence",
+   "committee_id": 81,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56432",
+   "title": "Correspondence from DHSC - Corridor Care and Paediatric Urgent and Emergency Care Plans",
+   "url": "https://committees.parliament.uk/publications/56432/documents/318014/default/",
+   "published_at": "2026-12-16T14:00:00",
+   "summary": "Correspondence · Inquiry: Corridor Care",
+   "doc_type": "committee correspondence",
+   "committee_id": 81,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56433",
+   "title": "Correspondence from DHSC - Sickle Cell Emergency Department Bypass unit",
+   "url": "https://committees.parliament.uk/publications/56433/documents/318015/default/",
+   "published_at": "2026-12-16T14:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 81,
+   "_part": "publications"
   },
   {
    "item_id": "cmt_ev_29058",
@@ -73,15 +164,45 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_news_378_E3dUNhS3F5SmJ5SUd0ckxST3FaMUpuSVlFcF9vMA",
+   "title": "BBC Charter review and future funding announcement: Comment from DCMS Committee Chair Dame Caroline Dinenage MP",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQY0lDZnF5bVhHd1BnbjAxSmJFd01ZM0I3ZkJ4YlJaSUVBdUZia3FseDBSLXktbzAtYV9QMmZXZ1dOWGo1ZTZ1VUFGSHBPWVE5UVpQcVRPTGNuT2FzNEc4UUNWaVdvbEgzYkcyY2RxYXNUeG8xbzRVSFlnRkJ2SUIxcVdnSTlxYWpudjJRcmI0WjBERzFfMnlnTzNOX2w5Wllwa2FsNnBjMTA5ZElOS3VjbXJvd0ktYmoxZ3RxZUo1Nk9lUERVNkhTWGw2YXNrMUp5Z2tfNGVlNWtqb0RCVWVLX0JUakZQVzBOVHBrTTNER3pheWZIczktNm9CX0lqSnkyZmY5Mld2Vk1rYnAzRFNiQlVaelFNQWJLeVE3dUNhS3F5SmJ5SUd0ckxST3FaMUpuSVlFcF9vMA?oc=5",
+   "published_at": "2026-12-16T12:14:40+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 378,
+   "_part": "news"
+  },
+  {
+   "item_id": "cmt_pub_56219",
+   "title": "Correspondence from DHSC - Antimicrobial resistance progress report",
+   "url": "https://committees.parliament.uk/publications/56219/documents/317044/default/",
+   "published_at": "2026-12-16T12:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 81,
+   "_part": "publications"
+  },
+  {
    "item_id": "cmt_ev_28708",
    "title": "Formal meeting (oral evidence session): Children’s social care",
    "url": "https://committees.parliament.uk/event/28708/",
    "published_at": "2026-12-16T11:00:00",
-   "summary": "Room 1, Palace of Westminster",
+   "summary": "Room 2, Palace of Westminster",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 430,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_pub_56224",
+   "title": "Correspondence from Baroness Amos – oral evidence session 15 July",
+   "url": "https://committees.parliament.uk/publications/56224/documents/317064/default/",
+   "published_at": "2026-12-16T10:00:00",
+   "summary": "Correspondence · Inquiry: Maternity Reviews",
+   "doc_type": "committee correspondence",
+   "committee_id": 81,
+   "_part": "publications"
   },
   {
    "item_id": "cmt_ev_28957",
@@ -106,10 +227,40 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_pub_56434",
+   "title": "Letter to Anthropic relating to their letter of 11 December regarding the METR report on AI Research and Development at Anthropic, 16 December 2026",
+   "url": "https://committees.parliament.uk/publications/56434/documents/318019/default/",
+   "published_at": "2026-12-16T08:15:00",
+   "summary": "Correspondence · Inquiry: AI adoption, safety and governance",
+   "doc_type": "committee correspondence",
+   "committee_id": 365,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56455",
+   "title": "Correspondence from the FCA to the Chair, relating to motor finance litigation update, dated 15 December 2026",
+   "url": "https://committees.parliament.uk/publications/56455/documents/318191/default/",
+   "published_at": "2026-12-16T05:20:00",
+   "summary": "Correspondence · Inquiry: Work of the Financial Conduct Authority",
+   "doc_type": "committee correspondence",
+   "committee_id": 158,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56456",
+   "title": "Correspondence from the Claims Management Association to the Chair, relating to motor finance compensation scheme, dated 15 December 2026",
+   "url": "https://committees.parliament.uk/publications/56456/documents/318192/default/",
+   "published_at": "2026-12-16T05:05:00",
+   "summary": "Correspondence · Inquiry: Work of the Financial Conduct Authority",
+   "doc_type": "committee correspondence",
+   "committee_id": 158,
+   "_part": "publications"
+  },
+  {
    "item_id": "cmt_news_135_VHBTai1SZTZQX0tqYWVVOWFGN3FlLWpnM0V1azJa",
    "title": "Government must strengthen support for UK agri-tech sector to drive growth and improve global food security",
    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQYnBKaC1SaU9xc0VXSnJOc3dSaWN3OFBadUxFWksybUN4aFBJYjJCVjRPUFlQMEpHMFlnU1I1LTVROFFRelRDdW9DRFlwM2REbEtVVDBUUEY5VEZUTzVHQUYyZEtpMmhtUlBzWlZ3bzlMNGs5ZjAxb01jZU80YXBpQlk1T0cyTy03dUVOYVRTWlhHWHBXaWFOb0ZJQkVTWDVuLU1RTW4xVXltc1k5RTRzUFBrMDU0dmpCbTg0cWFqUzhseDdFWHZCcHppTjVqdUg5RldRRUxYaGlQZ2dUelBYbFpRWm5YSUZ4ZlYzUS10bnlQNEdyLXpJczJxYlVFX29UWk9GTVRQNk85TmdaSW52THdLVHBTai1SZTZQX0tqYWVVOWFGN3FlLWpnM0V1azJa?oc=5",
-   "published_at": "2026-12-16T00:19:05+00:00",
+   "published_at": "2026-12-16T00:20:17+00:00",
    "summary": "",
    "doc_type": "committee news",
    "committee_id": 135,
@@ -744,16 +895,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_56262",
-   "title": "Letter form the Chief Executive of the Competition and Markets Authority relating to consumer protection and enforcement, 2 December 2026",
-   "url": "https://committees.parliament.uk/publications/56262/documents/317149/default/",
-   "published_at": "2026-12-08T15:30:00",
-   "summary": "Correspondence · Inquiry: Consumer protection",
-   "doc_type": "committee correspondence",
-   "committee_id": 365,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_pub_56235",
    "title": "Letter from Ian Murray MP, Minister for Creative Industries, Media and Online Safety, regarding Consultation on AI Chatbots and Illegal Harms, 7 December 2026",
    "url": "https://committees.parliament.uk/publications/56235/documents/317089/default/",
@@ -1344,16 +1485,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55969",
-   "title": "Letter from Rt Hon Lisa Nandy MP, Secretary of State for Digital, Culture, Media and Sport, regarding the Ticket Tout Ban Bill, 20 November 2026",
-   "url": "https://committees.parliament.uk/publications/55969/documents/315682/default/",
-   "published_at": "2026-11-24T12:10:00",
-   "summary": "Correspondence · Inquiry: The work of the Department for Digital, Culture, Media and Sport",
-   "doc_type": "committee correspondence",
-   "committee_id": 378,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_pub_55948",
    "title": "Correspondence from the CEO of NISTA to the Chair, relating to Voluntary Exit Scheme, dated 16 November 2026",
    "url": "https://committees.parliament.uk/publications/55948/documents/315619/default/",
@@ -1558,8 +1689,8 @@
    "title": "Government Response to the Committee's eighth report",
    "url": "https://committees.parliament.uk/publications/55824/documents/311896/default/",
    "published_at": "2026-11-12T16:27:00",
-   "summary": "Special Report · Inquiry: Healthy Ageing: physical activity in an ageing society",
-   "doc_type": "committee report",
+   "summary": "Government Response · Inquiry: Healthy Ageing: physical activity in an ageing society",
+   "doc_type": "government_response",
    "committee_id": 81,
    "_part": "publications"
   },
@@ -1744,16 +1875,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55693",
-   "title": "Correspondence from the ASA - Supplements for ADHD and autism compliance",
-   "url": "https://committees.parliament.uk/publications/55693/documents/309541/default/",
-   "published_at": "2026-11-04T12:49:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 81,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_pub_55691",
    "title": "Correspondence from Secretary of State, DBST, re Science diplomacy Government response, 23 October 2026",
    "url": "https://committees.parliament.uk/publications/55691/documents/309534/default/",
@@ -1894,16 +2015,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55641",
-   "title": "Correspondence to Baroness Amos- Follow up on 15 July Session",
-   "url": "https://committees.parliament.uk/publications/55641/documents/309229/default/",
-   "published_at": "2026-11-03T13:31:00",
-   "summary": "Correspondence · Inquiry: Maternity Reviews",
-   "doc_type": "committee correspondence",
-   "committee_id": 81,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_pub_55626",
    "title": "Correspondence from the Chief Executive of the FCA to Chair on response to letter on Budget security and market sensitivity, dated 2 November 2026",
    "url": "https://committees.parliament.uk/publications/55626/documents/309253/default/",
@@ -1911,16 +2022,6 @@
    "summary": "Correspondence · Inquiry: Budget 2026",
    "doc_type": "committee correspondence",
    "committee_id": 158,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55581",
-   "title": "6th Report - The obesity moonshot: making obesity a political priority",
-   "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmhealth/676/report.html",
-   "published_at": "2026-10-30T00:01:00",
-   "summary": "Report · Inquiry: Food and Weight Management",
-   "doc_type": "committee report",
-   "committee_id": 81,
    "_part": "publications"
   },
   {
@@ -1962,46 +2063,6 @@
    "doc_type": "inquiry",
    "committee_id": 81,
    "_part": "inquiries"
-  },
-  {
-   "item_id": "cmt_pub_55504",
-   "title": "Correspondence from Minister Frith- Government Response to the National Commission into the Regulation of AI in Healthcare",
-   "url": "https://committees.parliament.uk/publications/55504/documents/308141/default/",
-   "published_at": "2026-10-23T11:32:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 81,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55505",
-   "title": "Correspondence from Minister McGovern - Fonagy Report",
-   "url": "https://committees.parliament.uk/publications/55505/documents/308142/default/",
-   "published_at": "2026-10-23T11:32:00",
-   "summary": "Correspondence · Inquiry: Children and Young People's Mental Health",
-   "doc_type": "committee correspondence",
-   "committee_id": 81,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55503",
-   "title": "Correspondence from HM Treasury -  regarding the role of the 'District Valuer' and IFRS 16 in the NHS estate and neighbourhood health ambitions",
-   "url": "https://committees.parliament.uk/publications/55503/documents/308135/default/",
-   "published_at": "2026-10-23T10:22:00",
-   "summary": "Correspondence · Inquiry: Delivering the Neighbourhood Health Service: Estates",
-   "doc_type": "committee correspondence",
-   "committee_id": 81,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55495",
-   "title": "5th Report - Food and Weight Management: Modernising obesity treatment",
-   "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmhealth/518/report.html",
-   "published_at": "2026-10-23T00:01:00",
-   "summary": "Report · Inquiry: Food and Weight Management",
-   "doc_type": "committee report",
-   "committee_id": 81,
-   "_part": "publications"
   },
   {
    "item_id": "cmt_pub_55484",
@@ -2094,16 +2155,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55256",
-   "title": "Correspondence from the Chief Executive of HMRC to Chair relating to Tax Compliance in Professional Football, dated 12 October 2026",
-   "url": "https://committees.parliament.uk/publications/55256/documents/307046/default/",
-   "published_at": "2026-10-14T14:03:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 158,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_inq_10030",
    "title": "New pre-appointment hearing: Reappointment of David Roberts as the Chair of Court, Bank of England",
    "url": "https://committees.parliament.uk/work/10030/",
@@ -2112,16 +2163,6 @@
    "doc_type": "inquiry",
    "committee_id": 158,
    "_part": "inquiries"
-  },
-  {
-   "item_id": "cmt_pub_55171",
-   "title": "Correspondence from the Economic Secretary to the Treasury to the Chair relating to The Financial Services and Markets Act 2000 (Cryptoassets) (Miscellaneous Amendments) Regulations 2026, dated 25 September 2026",
-   "url": "https://committees.parliament.uk/publications/55171/documents/306791/default/",
-   "published_at": "2026-10-13T05:44:00",
-   "summary": "Correspondence · Inquiry: Work of HM Treasury",
-   "doc_type": "committee correspondence",
-   "committee_id": 158,
-   "_part": "publications"
   },
   {
    "item_id": "cmt_inq_10012",

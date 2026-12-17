@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:14:32+00:00",
+ "generated_at": "2026-12-17T00:04:30+00:00",
  "committee_ids": [
   81,
   135,
@@ -73,6 +73,46 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_pub_56354",
+   "title": "Correspondence from the Minister for Sport, Tourism, Place and Digital Government, re the Information Commission’s Code of Practice on EdTech, 4 December 2026",
+   "url": "https://committees.parliament.uk/publications/56354/documents/317731/default/",
+   "published_at": "2026-12-17T00:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 135,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56355",
+   "title": "Correspondence from the Minister for Creative Industries, Media and Online Safety, re the consultation on AI chatbots and illegal harms, 7 December 2026",
+   "url": "https://committees.parliament.uk/publications/56355/documents/317733/default/",
+   "published_at": "2026-12-17T00:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 135,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56357",
+   "title": "Correspondence from the Secretary of State for Digital, Culture, Media and Sport, re regulations to raise the age for social media to 16, 8 December 2026",
+   "url": "https://committees.parliament.uk/publications/56357/documents/317735/default/",
+   "published_at": "2026-12-17T00:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 135,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_news_158_tQTBCZm9rWW1DYmNXSVhia3JvUHRKb3pLeGJya3M",
+   "title": "Treasury Committee",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BMVZmc2NWbVkydndjdnhKQm1YU290RGRRR2cyLUhiTHhXSzFwN2hFZjVGcmRyaENaSWxnLW8zMTNLRVRBOFdiNG5KSHFXYmpmNjdZaFQtQTBCZm9rWW1DYmNXSVhia3JvUHRKb3pLeGJya3M?oc=5",
+   "published_at": "2026-12-16T17:20:55+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 158,
+   "_part": "news"
+  },
+  {
    "item_id": "cmt_news_158_V1lkR1NiU2wycTJ3R1l1NXFQZ21fcl96OFZuRGlV",
    "title": "Report on new appointee to Bank of England FPC published",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0lpMVMyUXdMZ1pxSzhzQkI5RHpmQVNCM1hBYXFpblBvbkVIYmZlNTlOTUtMbXd3MXBHUE1GV1J3R3p0TmlBa083UnlVNFVVRHdrQVFqdmw1ZV8tbjJmRGZta0o2Z0hsbjhfZlY0THBjS0FjRGJyNC0ya0V2X2hKZTRaSHhDcWNWMzhoMGxyb3Rqd2Znb3V5WXdIZlNVanBBY3RhS1E3ZFRoWTVHY24tZDVkV1lkR1NiU2wycTJ3R1l1NXFQZ21fcl96OFZuRGlV?oc=5",
@@ -96,7 +136,7 @@
    "item_id": "cmt_news_378_WFJyRGFpVGVxemFYWklXUDlrTnkxNmJsSTUyb01R",
    "title": "Resale of Tickets Bill introduced to Parliament: Comment from DCMS Committee Chair Dame Caroline Dinenage MP",
    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPUnBNTXdlRXBfQjh2Y3BFWFZyUGxyTEE0R1NHLUpsRUNZSk1tQTZzaE4yOE1qR0VmS1E1Rk1OcnFUUUZXdnhsTmR0Mk5udWtEcGNtVVVmd04wYmhpVEZlZnU2NUttZkNlWkxfRWxILW5ZOVJuZlVMOXpEbzN1QTRDQVh2bS1SMGJpOHJranBCWVlzajZObWJkR3hMQ09DcmdLb2VyVERSNEZCV3BPY0dCMjBYbFpkY3MyTnR4SEpLZ2NKMHhSb2JIMGhvUjI3SWg0OHNXUFVHWkJVemU4WXN3dWdQUHBIZHAzRF9Zd2N1UzVJU2EwU01JMnI2TVpSR2dvRHhTMk5LNkdRTUpYSUZjZHEyQmU3WFJyRGFpVGVxemFYWklXUDlrTnkxNmJsSTUyb01R?oc=5",
-   "published_at": "2026-12-16T14:36:48+00:00",
+   "published_at": "2026-12-16T14:41:47+00:00",
    "summary": "",
    "doc_type": "committee news",
    "committee_id": 378,
@@ -750,39 +790,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 365,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_ev_28991",
-   "title": "Bank of England monetary policy independence at 30: Still fit for purpose?",
-   "url": "https://committees.parliament.uk/event/28991/",
-   "published_at": "2026-12-09T14:00:00",
-   "summary": "The Thatcher Room, Portcullis House · Bank of England monetary policy independence at 30: Still fit for purpose?",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 158,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_28707",
-   "title": "Formal meeting (oral evidence session): Children’s social care",
-   "url": "https://committees.parliament.uk/event/28707/",
-   "published_at": "2026-12-09T11:00:00",
-   "summary": "Room 3, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 430,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_28961",
-   "title": "Formal meeting (oral evidence session): The Online Safety Act: implementation and impact",
-   "url": "https://committees.parliament.uk/event/28961/",
-   "published_at": "2026-12-09T10:00:00",
-   "summary": "Room 4, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 170,
-   "_part": "events"
   },
   {
    "item_id": "cmt_pub_56274",
@@ -1905,26 +1912,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_pub_55698",
-   "title": "Correspondence with Sir Ian Chapman, CEO of UKRI, re Local Innovation Partnership Funds, 14 October",
-   "url": "https://committees.parliament.uk/publications/55698/documents/309551/default/",
-   "published_at": "2026-11-04T11:10:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 135,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55697",
-   "title": "Correspondence with Secretary of State, DBIST, re Science diplomacy government response, 15 September 2026",
-   "url": "https://committees.parliament.uk/publications/55697/documents/309548/default/",
-   "published_at": "2026-11-04T11:09:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 135,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_pub_55661",
    "title": "Letter to the Chair from Sarah Cardell, Chief Executive Officer, Competition and Markets Authority, dated 27 October 2026",
    "url": "https://committees.parliament.uk/publications/55661/documents/309339/default/",
@@ -1952,16 +1939,6 @@
    "summary": "Correspondence",
    "doc_type": "committee correspondence",
    "committee_id": 158,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55567",
-   "title": "5th Report - The science and regulation of hair and beauty products and treatments",
-   "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmsctech/59/report.html",
-   "published_at": "2026-11-04T00:01:00",
-   "summary": "Report · Inquiry: The science and regulation of hair and beauty products and treatments",
-   "doc_type": "committee report",
-   "committee_id": 135,
    "_part": "publications"
   },
   {

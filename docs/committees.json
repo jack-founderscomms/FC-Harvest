@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:04:30+00:00",
+ "generated_at": "2026-12-17T13:02:07+00:00",
  "committee_ids": [
   81,
   135,
@@ -51,6 +51,17 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_ev_29201",
+   "title": "Formal meeting (oral evidence session): Work of the Financial Conduct Authority",
+   "url": "https://committees.parliament.uk/event/29201/",
+   "published_at": "2027-01-06T14:00:00",
+   "summary": "TBC",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 158,
+   "_part": "events"
+  },
+  {
    "item_id": "cmt_ev_29119",
    "title": "Formal meeting (oral evidence session)",
    "url": "https://committees.parliament.uk/event/29119/",
@@ -71,6 +82,16 @@
    "_is_event": true,
    "committee_id": 517,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_pub_56466",
+   "title": "Correspondence from the Governor of the Bank of England relating to cyber resilience, dated 17 December 2026",
+   "url": "https://committees.parliament.uk/publications/56466/documents/318507/default/",
+   "published_at": "2026-12-17T11:00:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 158,
+   "_part": "publications"
   },
   {
    "item_id": "cmt_pub_56354",
@@ -665,7 +686,7 @@
    "item_id": "cmt_news_158_2SG9VX2o3R3NON0xfMDNZR0tKU0ozUVJrUHJvUDE",
    "title": "Stablecoins, tokenisation and the 'digital pound': New inquiry on digital assets in financial services launches",
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPcFpIRDY2QzBQdGo3Z29wRmE3aEpDYmViNnZFNTV5eVRNNjdBSnJFRUpQVUxqTm1VVWFVeDZUaUFIN0RtQWpmSGpWY05naTNqczh2MHF4NUtubHFqaUZQWWcwanVSQmt0MWFQbmgyVDBFNmxNRUdwT1kya3RMRFhTMmxMNXplNTcxZ3E3NFF2eFcwckxUOEF2N2hXM0dXd2ZQMFl1SV82TmY0cmNBNDdwLU1NSndSVm9rN3l4SUh2RHAzWVZiT2gtRnliUUd4QzR1STRlakRtMl9vbjdrUi1QbXdFVGRndUZ2ei1mNlpUY01hVER0aWE2SG9VX2o3R3NON0xfMDNZR0tKU0ozUVJrUHJvUDE?oc=5",
-   "published_at": "2026-12-14T21:45:00+00:00",
+   "published_at": "2026-12-14T22:47:17+00:00",
    "summary": "",
    "doc_type": "committee news",
    "committee_id": 158,
@@ -730,16 +751,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 170,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_517_Y3M1R3B2RjgxSEZPeHR4QnFucXNVbWI1MHpyb3JR",
-   "title": "Committee seeks views on resilience of UK industry’s foundational chemicals and materials",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOUEpldU9BWUUxVFdEQWV2c0lvWGtLc0dVWU9nbjlQSk9OQTV5dm1hYTBRLVhEV3owTGdoRkVTWHFrSUhJalpqZlhGN2I3a1FURGlnTTJFcnp6dFRiME5EYzlQeEZXZmRINnBJcEIzY28zX0x1REdid2stUm9UX2dyU1dPN2ZoMEtsMHdtUUdPbEk5WEt1V3RsbGJRNVAtRjlLWFhWVExTTUhHYmRVUVBwVEFGODVhUXJINHBrQzFJN2xSdHBCWTNNbS1ObkM1R1MwOGFqRHRPb3ZFUU8xMk5SRE1PRmZuRG9DM1ZqanB6RHFtY3M1R3B2RjgxSEZPeHR4QnFucXNVbWI1MHpyb3JR?oc=5",
-   "published_at": "2026-12-10T10:05:04+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 517,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_56185",
@@ -1006,7 +1017,7 @@
    "title": "New pre-appointment hearing: Appointment of Daniel E. Pinto to the Bank of England's Financial Policy Committee",
    "url": "https://committees.parliament.uk/work/10191/",
    "published_at": "2026-12-08T00:00:00",
-   "summary": "Pre-appointment hearing · Call for evidence closes 2026-12-17",
+   "summary": "Pre-appointment hearing",
    "doc_type": "inquiry",
    "committee_id": 158,
    "_part": "inquiries"
@@ -1642,26 +1653,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_news_81_U0syamI5Z1J5SzVUSnZ6cVplOHpUWDRGTWtMN2t3",
-   "title": "Health Committee to examine role of NHS in helping people back to work",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQkJlVGpjZllDckxwWndUSG16NEJScHkycURQc2lyQVhjTWpDcE9GVzNvb0pfYkxmRUtkVW1XV0tUcVA0ZWJXYm1EV0VuWkUxZ1VORG9SbXZCc014OVdNSnVBZnVmOTFlLU01UzI5WTFVUVI0emdJUlpOMTl2Yy1FLUVqb3QtZ2lPRUlLZnlsWmRIVXhMeExCVzJXOHJ6Z1JWY292dVJRbXE5YVdIX2hpc3E4NlFjVUJ1STJ1LUlSeHBVdmRsWTlRRDhvVFpQUWM0cDdFXzF5U0syamI5Z1J5SzVUSnZ6cVplOHpUWDRGTWtMN2t3?oc=5",
-   "published_at": "2026-11-17T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 81,
-   "_part": "news"
-  },
-  {
-   "item_id": "cmt_news_378_dDRUemdERkF0aEZpdlpNZGF1RjhwMS1nU3Rjc2Zn",
-   "title": "MPs to examine use of NDAs in media and entertainment industries",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVVNFbjJfR0dwWmIyemR5UVZ4bFBPRVdwbEo4ZHV6MnNJLWdsanJCamVCbFZ5LVNwVTNzVUNHZHdTOHljU1h3eDFhNGlTMW10a1pvcndfQlhXRGYzVm5idDQ2SG1WOTNuYW10a1lWYllBSFVvSktFbkliU2pUVnNvcW5yMkdBVDZnd3ZrbUZyVWlKY1NmTi1UWUowTmtxSmUwSkstNjFjOXREZHpYVTlEcElVZXJZVzNtVzg2UzlteXlLUXdKTEhQa3AtcE41TDZ5NmtITTlsWDRwUDhQdDRUemdERkF0aEZpdlpNZGF1RjhwMS1nU3Rjc2Zn?oc=5",
-   "published_at": "2026-11-17T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 378,
-   "_part": "news"
-  },
-  {
    "item_id": "cmt_pub_55845",
    "title": "Correspondence to No 10 North  - section 75",
    "url": "https://committees.parliament.uk/publications/55845/documents/315576/default/",
@@ -2067,16 +2058,6 @@
    "url": "https://committees.parliament.uk/publications/55394/documents/307558/default/",
    "published_at": "2026-10-20T05:39:00",
    "summary": "Correspondence · Inquiry: Work of HM Treasury",
-   "doc_type": "committee correspondence",
-   "committee_id": 158,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55393",
-   "title": "Correspondence from the Chair of Court, Bank of England to the Chair relating to new model of independent reviews, dated 12 October 2026",
-   "url": "https://committees.parliament.uk/publications/55393/documents/307556/default/",
-   "published_at": "2026-10-20T05:37:00",
-   "summary": "Correspondence",
    "doc_type": "committee correspondence",
    "committee_id": 158,
    "_part": "publications"

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:01:57+00:00",
+ "generated_at": "2026-12-18T12:43:35+00:00",
  "committee_ids": [
   81,
   135,
@@ -84,6 +84,26 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_pub_56485",
+   "title": "Government response to the Committee's policy letter on the BBC Charter Review, 16 December 2026",
+   "url": "https://committees.parliament.uk/publications/56485/documents/318630/default/",
+   "published_at": "2026-12-18T12:00:00",
+   "summary": "Correspondence · Inquiry: BBC Charter Renewal",
+   "doc_type": "committee correspondence",
+   "committee_id": 170,
+   "_part": "publications"
+  },
+  {
+   "item_id": "cmt_pub_56484",
+   "title": "Letter to the Chair from Rt Hon Lisa Nandy MP, Secretary of State for Digital, Culture, Media and Sport, Department for Digital, Culture, Media and Sport, dated 16 December 2026",
+   "url": "https://committees.parliament.uk/publications/56484/documents/318627/default/",
+   "published_at": "2026-12-18T11:59:00",
+   "summary": "Correspondence · Inquiry: BBC Charter Renewal",
+   "doc_type": "committee correspondence",
+   "committee_id": 170,
+   "_part": "publications"
+  },
+  {
    "item_id": "cmt_pub_56466",
    "title": "Correspondence from the Governor of the Bank of England relating to cyber resilience, dated 17 December 2026",
    "url": "https://committees.parliament.uk/publications/56466/documents/318507/default/",
@@ -92,16 +112,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 158,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_158_tQTBCZm9rWW1DYmNXSVhia3JvUHRKb3pLeGJya3M",
-   "title": "Treasury Committee",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BMVZmc2NWbVkydndjdnhKQm1YU290RGRRR2cyLUhiTHhXSzFwN2hFZjVGcmRyaENaSWxnLW8zMTNLRVRBOFdiNG5KSHFXYmpmNjdZaFQtQTBCZm9rWW1DYmNXSVhia3JvUHRKb3pLeGJya3M?oc=5",
-   "published_at": "2026-12-17T10:29:59+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 158,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_56354",
@@ -1223,6 +1233,16 @@
    "_part": "publications"
   },
   {
+   "item_id": "cmt_news_430_UlR5bG5Db0cyNF8zVUswTWQtM1kwekd1OEpFaURR",
+   "title": "Applications are now open for schools to take part in the next Youth Engagement Programme",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbWRNLXA3SFowZlJlaHBNNUppc0IzYmdnZUFrZ1QwOUczalF4WFRLYkw1OVhKdnFMNEVHa05nWHZ2d2pJRVNuak1jcTlKYXJLaV9HODk2Z3IyRmNJRjJ3eUFDdm5tVFJTUEhVamJ5aXZYM1ptaXJXQlIzR1VvdXBfRGlyMUY4QzVLa0E3bjdRQ0N5X0VJTmhHa0drMFU0LVBSaWljOFhPYV8wTkxEVms4bXl3LUFGYlBLLXR6WHlhSVppN1owVHlrWXlQVE40clpzQ2hVWklEcVhhLTJKQWVoM0EtN2ZzWHFGUlR5bG5Db0cyNF8zVUswTWQtM1kwekd1OEpFaURR?oc=5",
+   "published_at": "2026-11-30T14:07:18+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 430,
+   "_part": "news"
+  },
+  {
    "item_id": "cmt_inq_10172",
    "title": "New non-inquiry session: Insurers",
    "url": "https://committees.parliament.uk/work/10172/",
@@ -1611,26 +1631,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 135,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_365_IUlhvbXlBWUZvMEdYSm5SUjRVdU1Md0x1MUlmOFE",
-   "title": "Close AI safety gaps to secure Britain’s £400 billion AI growth opportunity, MPs urge",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQUkZPcW9pYkJlcWt4VmtKaEVPdy12Qk0yZ3hPaW1zdUVTSHg3MmZJTjczQVctZjE2VHpETy1JemN3dDNscHQyRzJyb2lPV3p3VW1XZm9NZXJGQlpfMllFNlNrRGNSeDNfM0FHdERIQTZRcldLZzRjeWstU2Vna21TQlBYNFBMMWpQRGtRTG9qanBjRWpaMzRiREE1Ym1IVEVWVEtUUDJ6VWgyVnFRT1F3Z2EwMU50Q2V1WFdOajRkSUMtU19kUWhLUndJNGZlR01Fb2tocW1VSjJmbFhvakhnSzhQOFFXNlVlcDY2cjhwU1MyNmxpaWtkb2xjUDNIUlhvbXlBWUZvMEdYSm5SUjRVdU1Md0x1MUlmOFE?oc=5",
-   "published_at": "2026-11-18T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 365,
-   "_part": "news"
-  },
-  {
-   "item_id": "cmt_news_830_bmk0dnBBMzFHSXp2U1J4d2NzM3Vab1NUZ3N2aE1o",
-   "title": "No time to lose to reverse the decline in childhood vaccination rates",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNM25xTWhUNHNFUFpWM3pEd2ZIM0tPdTVzRUU1NlllYlQ0Vi1Zbk9KTi1rVkFRajV1MmF1cjh6VFBlNVJwV0tlMkZvVmgwOFM0dTZzQlJ5UDVmMjY2c0lDSzBsZEVvSzc1clhadU1WLVNpWWNTWUp0eExmNld6OExkX1cxbkh4bGRPV3pzaThRbkUwczlSSnNweWZrM0ZqMGVJTG9NQXhSZlJ2blhrRE5xNzFXUHpTYUl4a3hhcUxGTWVZNjkwMGluT0xWeEw4YzZEOGxZZGRWbmk0dnBBMzFHSXp2U1J4d2NzM3Vab1NUZ3N2aE1o?oc=5",
-   "published_at": "2026-11-18T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 830,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_55838",
@@ -3833,16 +3833,6 @@
    "_part": "inquiries"
   },
   {
-   "item_id": "cmt_pub_48233",
-   "title": "Letter to the Chair from Ben Bradley, Senior Government Relations and Public Policy Manager, TikTok UK and Ireland, dated 29 May 2025",
-   "url": "https://committees.parliament.uk/publications/48233/documents/252378/default/",
-   "published_at": "2025-06-05T10:15:00",
-   "summary": "Correspondence · Inquiry: Media literacy",
-   "doc_type": "committee correspondence",
-   "committee_id": 170,
-   "_part": "publications"
-  },
-  {
    "item_id": "cmt_pub_48122",
    "title": "1st Report - Power struggle: Delivering Great Britain’s electricity grid infrastructure",
    "url": "https://publications.parliament.uk/pa/ld5901/ldselect/ldindreg/132/13202.htm",
@@ -3861,16 +3851,6 @@
    "doc_type": "inquiry",
    "committee_id": 430,
    "_part": "inquiries"
-  },
-  {
-   "item_id": "cmt_pub_48073",
-   "title": "Joint letter from the Chair and Chi Onwurah MP, Chair, House of Commons Science, Innovation and Technology Committee, dated 21 May 2025",
-   "url": "https://committees.parliament.uk/publications/48073/documents/251351/default/",
-   "published_at": "2025-05-22T09:55:00",
-   "summary": "Correspondence · Inquiry: Online Safety Bill",
-   "doc_type": "committee correspondence",
-   "committee_id": 170,
-   "_part": "publications"
   },
   {
    "item_id": "cmt_pub_48032",

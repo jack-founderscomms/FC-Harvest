@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:15:06+00:00",
+ "generated_at": "2026-12-21T23:03:04+00:00",
  "committee_ids": [
   81,
   135,
@@ -95,6 +95,16 @@
    "_part": "events"
   },
   {
+   "item_id": "cmt_inq_10203",
+   "title": "New inquiry: UK-Switzerland Free Trade Agreement",
+   "url": "https://committees.parliament.uk/work/10203/",
+   "published_at": "2026-12-21T00:00:00",
+   "summary": "Inquiry · Call for evidence closes 2027-01-29",
+   "doc_type": "inquiry",
+   "committee_id": 365,
+   "_part": "inquiries"
+  },
+  {
    "item_id": "cmt_pub_56485",
    "title": "Government response to the Committee's policy letter on the BBC Charter Review, 16 December 2026",
    "url": "https://committees.parliament.uk/publications/56485/documents/318630/default/",
@@ -163,6 +173,16 @@
    "doc_type": "committee correspondence",
    "committee_id": 378,
    "_part": "publications"
+  },
+  {
+   "item_id": "cmt_news_378_WFJyRGFpVGVxemFYWklXUDlrTnkxNmJsSTUyb01R",
+   "title": "Resale of Tickets Bill introduced to Parliament: Comment from DCMS Committee Chair Dame Caroline Dinenage MP",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPUnBNTXdlRXBfQjh2Y3BFWFZyUGxyTEE0R1NHLUpsRUNZSk1tQTZzaE4yOE1qR0VmS1E1Rk1OcnFUUUZXdnhsTmR0Mk5udWtEcGNtVVVmd04wYmhpVEZlZnU2NUttZkNlWkxfRWxILW5ZOVJuZlVMOXpEbzN1QTRDQVh2bS1SMGJpOHJranBCWVlzajZObWJkR3hMQ09DcmdLb2VyVERSNEZCV3BPY0dCMjBYbFpkY3MyTnR4SEpLZ2NKMHhSb2JIMGhvUjI3SWg0OHNXUFVHWkJVemU4WXN3dWdQUHBIZHAzRF9Zd2N1UzVJU2EwU01JMnI2TVpSR2dvRHhTMk5LNkdRTUpYSUZjZHEyQmU3WFJyRGFpVGVxemFYWklXUDlrTnkxNmJsSTUyb01R?oc=5",
+   "published_at": "2026-12-16T14:41:47+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 378,
+   "_part": "news"
   },
   {
    "item_id": "cmt_pub_56220",
@@ -3112,16 +3132,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 517,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_inq_9696",
-   "title": "New non-inquiry session: Royal Mail",
-   "url": "https://committees.parliament.uk/work/9696/",
-   "published_at": "2026-03-16T00:00:00",
-   "summary": "Non-inquiry session",
-   "doc_type": "inquiry",
-   "committee_id": 365,
-   "_part": "inquiries"
   },
   {
    "item_id": "cmt_inq_9685",

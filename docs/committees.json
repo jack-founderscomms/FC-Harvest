@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:55:28+00:00",
+ "generated_at": "2026-12-21T15:15:06+00:00",
  "committee_ids": [
   81,
   135,
@@ -26,6 +26,17 @@
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 175,
+   "_part": "events"
+  },
+  {
+   "item_id": "cmt_ev_29243",
+   "title": "Formal meeting (oral evidence session)",
+   "url": "https://committees.parliament.uk/event/29243/",
+   "published_at": "2027-01-19T14:00:00",
+   "summary": "To be confirmed",
+   "doc_type": "committee hearing",
+   "_is_event": true,
+   "committee_id": 170,
    "_part": "events"
   },
   {
@@ -144,16 +155,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_news_158_V1lkR1NiU2wycTJ3R1l1NXFQZ21fcl96OFZuRGlV",
-   "title": "Report on new appointee to Bank of England FPC published",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0lpMVMyUXdMZ1pxSzhzQkI5RHpmQVNCM1hBYXFpblBvbkVIYmZlNTlOTUtMbXd3MXBHUE1GV1J3R3p0TmlBa083UnlVNFVVRHdrQVFqdmw1ZV8tbjJmRGZta0o2Z0hsbjhfZlY0THBjS0FjRGJyNC0ya0V2X2hKZTRaSHhDcWNWMzhoMGxyb3Rqd2Znb3V5WXdIZlNVanBBY3RhS1E3ZFRoWTVHY24tZDVkV1lkR1NiU2wycTJ3R1l1NXFQZ21fcl96OFZuRGlV?oc=5",
-   "published_at": "2026-12-16T15:39:52+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 158,
-   "_part": "news"
-  },
-  {
    "item_id": "cmt_pub_56458",
    "title": "Letter from Rt Hon Lisa Nandy MP Secretary of State for Digital, Culture, Media and Sport regarding Government response to the Committee's report on the BBC Royal Charter Review, 16 December 2026",
    "url": "https://committees.parliament.uk/publications/56458/documents/318283/default/",
@@ -162,16 +163,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 378,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_378_WFJyRGFpVGVxemFYWklXUDlrTnkxNmJsSTUyb01R",
-   "title": "Resale of Tickets Bill introduced to Parliament: Comment from DCMS Committee Chair Dame Caroline Dinenage MP",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPUnBNTXdlRXBfQjh2Y3BFWFZyUGxyTEE0R1NHLUpsRUNZSk1tQTZzaE4yOE1qR0VmS1E1Rk1OcnFUUUZXdnhsTmR0Mk5udWtEcGNtVVVmd04wYmhpVEZlZnU2NUttZkNlWkxfRWxILW5ZOVJuZlVMOXpEbzN1QTRDQVh2bS1SMGJpOHJranBCWVlzajZObWJkR3hMQ09DcmdLb2VyVERSNEZCV3BPY0dCMjBYbFpkY3MyTnR4SEpLZ2NKMHhSb2JIMGhvUjI3SWg0OHNXUFVHWkJVemU4WXN3dWdQUHBIZHAzRF9Zd2N1UzVJU2EwU01JMnI2TVpSR2dvRHhTMk5LNkdRTUpYSUZjZHEyQmU3WFJyRGFpVGVxemFYWklXUDlrTnkxNmJsSTUyb01R?oc=5",
-   "published_at": "2026-12-16T14:41:47+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 378,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_56220",
@@ -326,16 +317,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 158,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_135_VHBTai1SZTZQX0tqYWVVOWFGN3FlLWpnM0V1azJa",
-   "title": "Government must strengthen support for UK agri-tech sector to drive growth and improve global food security",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQYnBKaC1SaU9xc0VXSnJOc3dSaWN3OFBadUxFWksybUN4aFBJYjJCVjRPUFlQMEpHMFlnU1I1LTVROFFRelRDdW9DRFlwM2REbEtVVDBUUEY5VEZUTzVHQUYyZEtpMmhtUlBzWlZ3bzlMNGs5ZjAxb01jZU80YXBpQlk1T0cyTy03dUVOYVRTWlhHWHBXaWFOb0ZJQkVTWDVuLU1RTW4xVXltc1k5RTRzUFBrMDU0dmpCbTg0cWFqUzhseDdFWHZCcHppTjVqdUg5RldRRUxYaGlQZ2dUelBYbFpRWm5YSUZ4ZlYzUS10bnlQNEdyLXpJczJxYlVFX29UWk9GTVRQNk85TmdaSW52THdLVHBTai1SZTZQX0tqYWVVOWFGN3FlLWpnM0V1azJa?oc=5",
-   "published_at": "2026-12-16T00:20:17+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 135,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_56387",
@@ -723,10 +704,20 @@
    "_part": "inquiries"
   },
   {
+   "item_id": "cmt_news_81_9JbWNYX21CVDc4cWZaRWxMTUpNV18xRVZjMEdZWQ",
+   "title": "MPs launch new inquiry into how NHS can help people return to work",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYkQ1TWlTMmc4TGZFYUhDV2l1dmUyd1E1RkxSRGNYc2NhRnZxakphU0FjRzN5eFdKVWtKNk55WDdaUExqelRQVUlnVHE2S3lWNlp0RWxFcEJpVndPQzVzZk8zODd3TS1CZWlSem12SU5KeXAzX2MxVElqSDJDNXVpbnV4UERseFQ4eTdzTDNoS1pzdGVoZU50YXYxNEp6ZEhKc0JXc2dPc0lnY2pzZEpaQ3BISVFCcVdOa2pBZ0NkSzVlNUdrX1FSTTVDTVZVNWVTTE9JbWNYX21CVDc4cWZaRWxMTUpNV18xRVZjMEdZWQ?oc=5",
+   "published_at": "2026-12-11T09:55:45+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 81,
+   "_part": "news"
+  },
+  {
    "item_id": "cmt_news_365_pUbjltVWhHMzhJYjlzY2N1M21rbTltRnJqdkxFZw",
    "title": "Cuts to postal services on the cards as Royal Mail recovery plan slips",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPRG5GZVVZa2VHZk1KeUtNZDlEdHhNOF9oZFJBck9jVEt1T2NiOG5CTmV1RFhoUXFlT2s3X0JpdDMzZ2ZRVFBTOHRsMllDQzhoSHpzeHlvQ0ZTSEhLOF9WQmNtS2dYN1hzX3dBMDFuM0FDQlR4NEJvS19rekdKVHFMa3dnWTJOSnRueG4xZDcyYkQ2X1dUOGFtT3VBenY1eE5BMVFpWG1CdmpXQ0RFVGRKLW1fQU9HZnJXQVBmbVZqTUdaUFJjdm9HWGwyelRrbUlyRGplQXV6eFhJZVU2aXdKUENXNTJhOGUtSkRmR0pUbjltVWhHMzhJYjlzY2N1M21rbTltRnJqdkxFZw?oc=5",
-   "published_at": "2026-12-11T10:00:25+00:00",
+   "published_at": "2026-12-11T08:00:00+00:00",
    "summary": "",
    "doc_type": "committee news",
    "committee_id": 365,
@@ -751,6 +742,16 @@
    "doc_type": "committee correspondence",
    "committee_id": 170,
    "_part": "publications"
+  },
+  {
+   "item_id": "cmt_news_517_Y3M1R3B2RjgxSEZPeHR4QnFucXNVbWI1MHpyb3JR",
+   "title": "Committee seeks views on resilience of UK industry’s foundational chemicals and materials",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOUEpldU9BWUUxVFdEQWV2c0lvWGtLc0dVWU9nbjlQSk9OQTV5dm1hYTBRLVhEV3owTGdoRkVTWHFrSUhJalpqZlhGN2I3a1FURGlnTTJFcnp6dFRiME5EYzlQeEZXZmRINnBJcEIzY28zX0x1REdid2stUm9UX2dyU1dPN2ZoMEtsMHdtUUdPbEk5WEt1V3RsbGJRNVAtRjlLWFhWVExTTUhHYmRVUVBwVEFGODVhUXJINHBrQzFJN2xSdHBCWTNNbS1ObkM1R1MwOGFqRHRPb3ZFUU8xMk5SRE1PRmZuRG9DM1ZqanB6RHFtY3M1R3B2RjgxSEZPeHR4QnFucXNVbWI1MHpyb3JR?oc=5",
+   "published_at": "2026-12-10T10:05:04+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 517,
+   "_part": "news"
   },
   {
    "item_id": "cmt_pub_56185",
@@ -1033,16 +1034,6 @@
    "_part": "inquiries"
   },
   {
-   "item_id": "cmt_news_378_dk96dkpKdDYwNktGNHFWajdHX0tod1lUWVBaNkRn",
-   "title": "MPs launch new inquiry examining UK’s video games sector",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVXFKTjdsOGlEUVdOWW5BWDUyMHB6djVwRU9fTHVUS25JZTRrMWp4SjRVMEg2VTRsN2ZGdkFJR3VCQWYxLUxodnRSZnRnczhBMFNvZWZaTHdBMjI4YzVDcnFjRzZGdWpXYkhuQ08tZERLMTlaSnE3cGZQMEoyX2lIa2FLR0d1bDdwbnhmYjNNV2JnU2xZTHlGOFk5blk2amY1bjQzbnRjb0JWdGlNTlZ0Y21XQUQ5a19XT2pKQXRwai1FazRhMDRuRWViUjkyaWlMdk96dkpKdDYwNktGNHFWajdHX0tod1lUWVBaNkRn?oc=5",
-   "published_at": "2026-12-07T10:56:28+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 378,
-   "_part": "news"
-  },
-  {
    "item_id": "cmt_pub_56184",
    "title": "Correspondence to Minister of State relating to Hospital Discharge for People Experiencing Homelessness evidence session on 18 Nov",
    "url": "https://committees.parliament.uk/publications/56184/documents/316944/default/",
@@ -1051,6 +1042,16 @@
    "doc_type": "committee correspondence",
    "committee_id": 81,
    "_part": "publications"
+  },
+  {
+   "item_id": "cmt_news_378_dk96dkpKdDYwNktGNHFWajdHX0tod1lUWVBaNkRn",
+   "title": "MPs launch new inquiry examining UK’s video games sector",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVXFKTjdsOGlEUVdOWW5BWDUyMHB6djVwRU9fTHVUS25JZTRrMWp4SjRVMEg2VTRsN2ZGdkFJR3VCQWYxLUxodnRSZnRnczhBMFNvZWZaTHdBMjI4YzVDcnFjRzZGdWpXYkhuQ08tZERLMTlaSnE3cGZQMEoyX2lIa2FLR0d1bDdwbnhmYjNNV2JnU2xZTHlGOFk5blk2amY1bjQzbnRjb0JWdGlNTlZ0Y21XQUQ5a19XT2pKQXRwai1FazRhMDRuRWViUjkyaWlMdk96dkpKdDYwNktGNHFWajdHX0tod1lUWVBaNkRn?oc=5",
+   "published_at": "2026-12-07T08:00:00+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 378,
+   "_part": "news"
   },
   {
    "item_id": "cmt_inq_10170",
@@ -1236,7 +1237,7 @@
    "item_id": "cmt_news_430_UlR5bG5Db0cyNF8zVUswTWQtM1kwekd1OEpFaURR",
    "title": "Applications are now open for schools to take part in the next Youth Engagement Programme",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbWRNLXA3SFowZlJlaHBNNUppc0IzYmdnZUFrZ1QwOUczalF4WFRLYkw1OVhKdnFMNEVHa05nWHZ2d2pJRVNuak1jcTlKYXJLaV9HODk2Z3IyRmNJRjJ3eUFDdm5tVFJTUEhVamJ5aXZYM1ptaXJXQlIzR1VvdXBfRGlyMUY4QzVLa0E3bjdRQ0N5X0VJTmhHa0drMFU0LVBSaWljOFhPYV8wTkxEVms4bXl3LUFGYlBLLXR6WHlhSVppN1owVHlrWXlQVE40clpzQ2hVWklEcVhhLTJKQWVoM0EtN2ZzWHFGUlR5bG5Db0cyNF8zVUswTWQtM1kwekd1OEpFaURR?oc=5",
-   "published_at": "2026-11-30T14:07:18+00:00",
+   "published_at": "2026-11-30T08:00:00+00:00",
    "summary": "",
    "doc_type": "committee news",
    "committee_id": 430,
@@ -1573,16 +1574,6 @@
    "_part": "inquiries"
   },
   {
-   "item_id": "cmt_news_81_toQkc0ck5naTEzRXQxdUFxR25tSFI2VGI2ZEZKUQ",
-   "title": "Plan needed to cut red tape and deliver GP practices for neighbourhood health vision, MPs tell government",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVHNaVWdYSHVmVVVfdThGX2tCRzFpUEtuR3RuMndHODNpR1lwYnJUYW1OaVFJdUNONFBhX0hxQnAzS0E3VTNOeE82T2lTUE1ERUpNZmZuVGpPTm5NTm15VDRrTHV3aS1XZmZrSlVTN2diT2ZrM1FaZS1VVTBMUmRXcU04WEk0OERSTXlTTmRuSDhYZWNIYVpNZUlveDd3QlEybU40SmVNUUVfZkxnMWs1eUp0TndxdkpFY3N0X0FaeTJXQ1p1a1pXbUJQZkI2VmVGdTdiUXdCVjZxelBBTWg0T1NrdnhLUll3N1VnQko1b3NFX0c4czdCakZDUERkajNOQ3JwRktoQkc0ck5naTEzRXQxdUFxR25tSFI2VGI2ZEZKUQ?oc=5",
-   "published_at": "2026-11-20T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 81,
-   "_part": "news"
-  },
-  {
    "item_id": "cmt_pub_55900",
    "title": "7th Report - Delivering the Neighbourhood Health Service: Estates",
    "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmhealth/237/report.html",
@@ -1591,16 +1582,6 @@
    "doc_type": "committee report",
    "committee_id": 81,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_365_tNM05GTlk4Y0lQWDFWQ0V1RWlyLVNrZkRGbHBIQw",
-   "title": "Business needs “milestones not mood music” from UK–EU summit",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSk1SVGxyZDNnWkU0YmtsUkN6MkM3Vnk1aUhHRlBleWhDTE5BSm1fc3FEMXpJWEkyRUtKYlBlOHRtQ1E2NEhIVlFkdjd3N2VWWVhaN1o1T2xVb1hSVjFLOVYtLVlsbERFTjhKZTRwek1acUt2SEZic2o3XzE5MW4xOGFzanAyM0RvMmVqQWhJaUJ6VzlpcTMxRjJhNjg5QUNQMVlyUGlUdHZzTFNCNzdPQVMyVjVGSVhrZmJBc2ZaNC1iSVRMVVJZcHktMDZkQmZERVhHVG9adE1CeWtNM05GTlk4Y0lQWDFWQ0V1RWlyLVNrZkRGbHBIQw?oc=5",
-   "published_at": "2026-11-19T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 365,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_55840",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:27:47+00:00",
+ "generated_at": "2026-12-23T13:48:10+00:00",
  "committee_ids": [
   81,
   135,
@@ -499,17 +499,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_ev_29055",
-   "title": "Formal meeting (oral evidence session): Employment rights",
-   "url": "https://committees.parliament.uk/event/29055/",
-   "published_at": "2026-12-15T14:00:00",
-   "summary": "The Wilson Room, Portcullis House",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 365,
-   "_part": "events"
-  },
-  {
    "item_id": "cmt_pub_56411",
    "title": "Letter from Anne Lyden, Director-General, National Galleries of Scotland, regarding tourism evidence session, 9 December 2026",
    "url": "https://committees.parliament.uk/publications/56411/documents/317888/default/",
@@ -610,50 +599,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_ev_28950",
-   "title": "Informal Meeting",
-   "url": "https://committees.parliament.uk/event/28950/",
-   "published_at": "2026-12-15T12:00:00",
-   "summary": "Room 5, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 81,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_29038",
-   "title": "Formal meeting (oral evidence session): Future of UK compute in the age of AI",
-   "url": "https://committees.parliament.uk/event/29038/",
-   "published_at": "2026-12-15T10:00:00",
-   "summary": "Room 4A, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 193,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_29057",
-   "title": "Appointment hearing: Daniel E. Pinto to the Bank of England's Financial Policy Committee",
-   "url": "https://committees.parliament.uk/event/29057/",
-   "published_at": "2026-12-15T09:30:00",
-   "summary": "The Thatcher Room, Portcullis House · Appointment of Daniel E. Pinto to the Bank of England's Financial Policy Committee",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 158,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_28744",
-   "title": "Formal meeting (oral evidence session): National Youth Strategy: One year on",
-   "url": "https://committees.parliament.uk/event/28744/",
-   "published_at": "2026-12-15T09:30:00",
-   "summary": "Room 16, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 378,
-   "_part": "events"
-  },
-  {
    "item_id": "cmt_pub_56385",
    "title": "Correspondence from the Chief Secretary to the Treasury to the Chairs of TSC, STC, BISTC on the allocation of funding from DSIT and DBT to BIST at Budget 2026, dated 8 December 2026",
    "url": "https://committees.parliament.uk/publications/56385/documents/317832/default/",
@@ -694,16 +639,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_news_158_2SG9VX2o3R3NON0xfMDNZR0tKU0ozUVJrUHJvUDE",
-   "title": "Stablecoins, tokenisation and the 'digital pound': New inquiry on digital assets in financial services launches",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPcFpIRDY2QzBQdGo3Z29wRmE3aEpDYmViNnZFNTV5eVRNNjdBSnJFRUpQVUxqTm1VVWFVeDZUaUFIN0RtQWpmSGpWY05naTNqczh2MHF4NUtubHFqaUZQWWcwanVSQmt0MWFQbmgyVDBFNmxNRUdwT1kya3RMRFhTMmxMNXplNTcxZ3E3NFF2eFcwckxUOEF2N2hXM0dXd2ZQMFl1SV82TmY0cmNBNDdwLU1NSndSVm9rN3l4SUh2RHAzWVZiT2gtRnliUUd4QzR1STRlakRtMl9vbjdrUi1QbXdFVGRndUZ2ei1mNlpUY01hVER0aWE2SG9VX2o3R3NON0xfMDNZR0tKU0ozUVJrUHJvUDE?oc=5",
-   "published_at": "2026-12-14T22:47:17+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 158,
-   "_part": "news"
-  },
-  {
    "item_id": "cmt_pub_56364",
    "title": "Letter to the British Business Bank relating to the administration of Poundland, 14 December 2026",
    "url": "https://committees.parliament.uk/publications/56364/documents/317751/default/",
@@ -712,6 +647,16 @@
    "doc_type": "committee correspondence",
    "committee_id": 365,
    "_part": "publications"
+  },
+  {
+   "item_id": "cmt_news_158_2SG9VX2o3R3NON0xfMDNZR0tKU0ozUVJrUHJvUDE",
+   "title": "Stablecoins, tokenisation and the 'digital pound': New inquiry on digital assets in financial services launches",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPcFpIRDY2QzBQdGo3Z29wRmE3aEpDYmViNnZFNTV5eVRNNjdBSnJFRUpQVUxqTm1VVWFVeDZUaUFIN0RtQWpmSGpWY05naTNqczh2MHF4NUtubHFqaUZQWWcwanVSQmt0MWFQbmgyVDBFNmxNRUdwT1kya3RMRFhTMmxMNXplNTcxZ3E3NFF2eFcwckxUOEF2N2hXM0dXd2ZQMFl1SV82TmY0cmNBNDdwLU1NSndSVm9rN3l4SUh2RHAzWVZiT2gtRnliUUd4QzR1STRlakRtMl9vbjdrUi1QbXdFVGRndUZ2ei1mNlpUY01hVER0aWE2SG9VX2o3R3NON0xfMDNZR0tKU0ozUVJrUHJvUDE?oc=5",
+   "published_at": "2026-12-14T08:00:00+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 158,
+   "_part": "news"
   },
   {
    "item_id": "cmt_inq_10194",
@@ -1562,16 +1507,6 @@
    "doc_type": "inquiry",
    "committee_id": 135,
    "_part": "inquiries"
-  },
-  {
-   "item_id": "cmt_news_193_F5MlNkOFRodnNnUkw4aUJGeEJ4anpUeUhVZjFUQQ",
-   "title": "The Future of UK compute in the age of AI inquiry launched",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeXNlS2pLV2VoOUZxS0RFQW9rUGphQThTSUZkNjZ6M2FCMmFKSkZEdGhBbDdmdW5lVjM4YUlqbWthbldNd3hqS2VuamNZUjBTYkxoYnV2cWIxY0hjUDBKdEk1d2d3WTRxUldHMEhGOGlzMjJRZG5mekhkaURpbDBUN0ZwQnVocVo5dzRpWlRiX1BaTEJXYjhnVFZGaUNtUWFHU2JVOVE1X0NsN1ZsMmRFSXVXSS1HV1lIdlpBdERzT2ZGM1g1Szg2a2F5MlNkOFRodnNnUkw4aUJGeEJ4anpUeUhVZjFUQQ?oc=5",
-   "published_at": "2026-11-23T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 193,
-   "_part": "news"
   },
   {
    "item_id": "cmt_inq_10147",

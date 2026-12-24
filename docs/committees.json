@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:59:08+00:00",
+ "generated_at": "2026-12-24T13:51:12+00:00",
  "committee_ids": [
   81,
   135,
@@ -165,6 +165,16 @@
    "_part": "publications"
   },
   {
+   "item_id": "cmt_news_158_V1lkR1NiU2wycTJ3R1l1NXFQZ21fcl96OFZuRGlV",
+   "title": "Report on new appointee to Bank of England FPC published",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0lpMVMyUXdMZ1pxSzhzQkI5RHpmQVNCM1hBYXFpblBvbkVIYmZlNTlOTUtMbXd3MXBHUE1GV1J3R3p0TmlBa083UnlVNFVVRHdrQVFqdmw1ZV8tbjJmRGZta0o2Z0hsbjhfZlY0THBjS0FjRGJyNC0ya0V2X2hKZTRaSHhDcWNWMzhoMGxyb3Rqd2Znb3V5WXdIZlNVanBBY3RhS1E3ZFRoWTVHY24tZDVkV1lkR1NiU2wycTJ3R1l1NXFQZ21fcl96OFZuRGlV?oc=5",
+   "published_at": "2026-12-16T15:39:52+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 158,
+   "_part": "news"
+  },
+  {
    "item_id": "cmt_pub_56458",
    "title": "Letter from Rt Hon Lisa Nandy MP Secretary of State for Digital, Culture, Media and Sport regarding Government response to the Committee's report on the BBC Royal Charter Review, 16 December 2026",
    "url": "https://committees.parliament.uk/publications/56458/documents/318283/default/",
@@ -173,16 +183,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 378,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_378_WFJyRGFpVGVxemFYWklXUDlrTnkxNmJsSTUyb01R",
-   "title": "Resale of Tickets Bill introduced to Parliament: Comment from DCMS Committee Chair Dame Caroline Dinenage MP",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPUnBNTXdlRXBfQjh2Y3BFWFZyUGxyTEE0R1NHLUpsRUNZSk1tQTZzaE4yOE1qR0VmS1E1Rk1OcnFUUUZXdnhsTmR0Mk5udWtEcGNtVVVmd04wYmhpVEZlZnU2NUttZkNlWkxfRWxILW5ZOVJuZlVMOXpEbzN1QTRDQVh2bS1SMGJpOHJranBCWVlzajZObWJkR3hMQ09DcmdLb2VyVERSNEZCV3BPY0dCMjBYbFpkY3MyTnR4SEpLZ2NKMHhSb2JIMGhvUjI3SWg0OHNXUFVHWkJVemU4WXN3dWdQUHBIZHAzRF9Zd2N1UzVJU2EwU01JMnI2TVpSR2dvRHhTMk5LNkdRTUpYSUZjZHEyQmU3WFJyRGFpVGVxemFYWklXUDlrTnkxNmJsSTUyb01R?oc=5",
-   "published_at": "2026-12-16T14:41:47+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 378,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_56220",
@@ -235,17 +235,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_ev_29058",
-   "title": "Work of the Financial Conduct Authority",
-   "url": "https://committees.parliament.uk/event/29058/",
-   "published_at": "2026-12-16T14:00:00",
-   "summary": "The Grimond Room, Portcullis House · Work of the Financial Conduct Authority",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 158,
-   "_part": "events"
-  },
-  {
    "item_id": "cmt_news_378_E3dUNhS3F5SmJ5SUd0ckxST3FaMUpuSVlFcF9vMA",
    "title": "BBC Charter review and future funding announcement: Comment from DCMS Committee Chair Dame Caroline Dinenage MP",
    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQY0lDZnF5bVhHd1BnbjAxSmJFd01ZM0I3ZkJ4YlJaSUVBdUZia3FseDBSLXktbzAtYV9QMmZXZ1dOWGo1ZTZ1VUFGSHBPWVE5UVpQcVRPTGNuT2FzNEc4UUNWaVdvbEgzYkcyY2RxYXNUeG8xbzRVSFlnRkJ2SUIxcVdnSTlxYWpudjJRcmI0WjBERzFfMnlnTzNOX2w5Wllwa2FsNnBjMTA5ZElOS3VjbXJvd0ktYmoxZ3RxZUo1Nk9lUERVNkhTWGw2YXNrMUp5Z2tfNGVlNWtqb0RCVWVLX0JUakZQVzBOVHBrTTNER3pheWZIczktNm9CX0lqSnkyZmY5Mld2Vk1rYnAzRFNiQlVaelFNQWJLeVE3dUNhS3F5SmJ5SUd0ckxST3FaMUpuSVlFcF9vMA?oc=5",
@@ -266,17 +255,6 @@
    "_part": "publications"
   },
   {
-   "item_id": "cmt_ev_28708",
-   "title": "Formal meeting (oral evidence session): Children’s social care",
-   "url": "https://committees.parliament.uk/event/28708/",
-   "published_at": "2026-12-16T11:00:00",
-   "summary": "Room 2, Palace of Westminster",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 430,
-   "_part": "events"
-  },
-  {
    "item_id": "cmt_pub_56224",
    "title": "Correspondence from Baroness Amos – oral evidence session 15 July",
    "url": "https://committees.parliament.uk/publications/56224/documents/317064/default/",
@@ -285,28 +263,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 81,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_ev_28957",
-   "title": "Oral Evidence",
-   "url": "https://committees.parliament.uk/event/28957/",
-   "published_at": "2026-12-16T09:15:00",
-   "summary": "The Grimond Room, Portcullis House · Primodos",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 81,
-   "_part": "events"
-  },
-  {
-   "item_id": "cmt_ev_28420",
-   "title": "Formal meeting (oral evidence session): Low-energy computing",
-   "url": "https://committees.parliament.uk/event/28420/",
-   "published_at": "2026-12-16T09:00:00",
-   "summary": "The Macmillan Room, Portcullis House",
-   "doc_type": "committee hearing",
-   "_is_event": true,
-   "committee_id": 135,
-   "_part": "events"
   },
   {
    "item_id": "cmt_pub_56434",
@@ -337,6 +293,16 @@
    "doc_type": "committee correspondence",
    "committee_id": 158,
    "_part": "publications"
+  },
+  {
+   "item_id": "cmt_news_135_VHBTai1SZTZQX0tqYWVVOWFGN3FlLWpnM0V1azJa",
+   "title": "Government must strengthen support for UK agri-tech sector to drive growth and improve global food security",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQYnBKaC1SaU9xc0VXSnJOc3dSaWN3OFBadUxFWksybUN4aFBJYjJCVjRPUFlQMEpHMFlnU1I1LTVROFFRelRDdW9DRFlwM2REbEtVVDBUUEY5VEZUTzVHQUYyZEtpMmhtUlBzWlZ3bzlMNGs5ZjAxb01jZU80YXBpQlk1T0cyTy03dUVOYVRTWlhHWHBXaWFOb0ZJQkVTWDVuLU1RTW4xVXltc1k5RTRzUFBrMDU0dmpCbTg0cWFqUzhseDdFWHZCcHppTjVqdUg5RldRRUxYaGlQZ2dUelBYbFpRWm5YSUZ4ZlYzUS10bnlQNEdyLXpJczJxYlVFX29UWk9GTVRQNk85TmdaSW52THdLVHBTai1SZTZQX0tqYWVVOWFGN3FlLWpnM0V1azJa?oc=5",
+   "published_at": "2026-12-16T00:20:17+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 135,
+   "_part": "news"
   },
   {
    "item_id": "cmt_pub_56387",

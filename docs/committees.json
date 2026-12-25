@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:00:13+00:00",
+ "generated_at": "2026-12-25T13:45:22+00:00",
  "committee_ids": [
   81,
   135,
@@ -273,6 +273,16 @@
    "doc_type": "committee correspondence",
    "committee_id": 365,
    "_part": "publications"
+  },
+  {
+   "item_id": "cmt_news_378_WFJyRGFpVGVxemFYWklXUDlrTnkxNmJsSTUyb01R",
+   "title": "Resale of Tickets Bill introduced to Parliament: Comment from DCMS Committee Chair Dame Caroline Dinenage MP",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPUnBNTXdlRXBfQjh2Y3BFWFZyUGxyTEE0R1NHLUpsRUNZSk1tQTZzaE4yOE1qR0VmS1E1Rk1OcnFUUUZXdnhsTmR0Mk5udWtEcGNtVVVmd04wYmhpVEZlZnU2NUttZkNlWkxfRWxILW5ZOVJuZlVMOXpEbzN1QTRDQVh2bS1SMGJpOHJranBCWVlzajZObWJkR3hMQ09DcmdLb2VyVERSNEZCV3BPY0dCMjBYbFpkY3MyTnR4SEpLZ2NKMHhSb2JIMGhvUjI3SWg0OHNXUFVHWkJVemU4WXN3dWdQUHBIZHAzRF9Zd2N1UzVJU2EwU01JMnI2TVpSR2dvRHhTMk5LNkdRTUpYSUZjZHEyQmU3WFJyRGFpVGVxemFYWklXUDlrTnkxNmJsSTUyb01R?oc=5",
+   "published_at": "2026-12-16T08:00:00+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 378,
+   "_part": "news"
   },
   {
    "item_id": "cmt_pub_56455",
@@ -975,6 +985,16 @@
    "_part": "news"
   },
   {
+   "item_id": "cmt_news_81_tVVlLU2lLWVpaNzlsNl9sMGp0bllOS1lKR1dEenc",
+   "title": "What would ‘good’ look like? MPs to examine social care at home and abroad",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWnZlTy16UFVQZVBwQ2NQX1ZQZlRGdWJETWV5a09sXzdqVW1CbWVWOTVrRkVTY203aXBLVE1LY0tydV9BWmY3M0VObUNSbzRzTUxrVEFqN3hGLXpPWl9DMnF3czlUZWYwTXhQVFpHVjFpc19pWThHZzJ6cHpjcHZwczBDSXo0MWZjcHVCVllBdWpJdTJ2bmJpbERpaml0MVp1NFotTmJscm5jTkZNbXBnVUlNSTZUWklpNGhBV2dfbmJGQ3paOHEtS1ZiNmxtaTU4YVpfS1FrYTJtVVlLU2lLWVpaNzlsNl9sMGp0bllOS1lKR1dEenc?oc=5",
+   "published_at": "2026-12-04T10:49:34+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 81,
+   "_part": "news"
+  },
+  {
    "item_id": "cmt_inq_10170",
    "title": "New inquiry: Delivering good quality adult social care",
    "url": "https://committees.parliament.uk/work/10170/",
@@ -1403,26 +1423,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 378,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_365_jUjl4ZWd0Z3RFRVJvOWJjdXlhUTJURjlZSHZ4T3c",
-   "title": "Business, Innovation, Science and Trade Committee write to Poundland owners Gordon Brothers",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOakxpMlJ2bXo1emdJbEV5bHFpZ0ZUa2FlT01WQlpYS09CUE9YWWVRMGNnR0RWYjFpWWUwRXMxZ2R6cjNZYk1LNzFSWUNKZXl3OGwwbFFkQjdHUXRrNldfdlh3NHYtQUNnSUVIT1BfZERfV0FNRWF5RFl2MUc1WUQtZXVDS1pEai1KQmwxSDRndkI4ZjE0OEJEdFRpbTNCakNaX0J3WWotdktVOWxBek04NWNTcUpWZU5VUEF0QUdYVUUya2JCdFl4LWdJYllXc2E2Y1dNSWdGcFFsVTZvVklDckJFdGY1QUNpNHZoRktzSU5HV2NTNV9FSS1abjZZRHRzZkt0Vk1jUjl4ZWd0Z3RFRVJvOWJjdXlhUTJURjlZSHZ4T3c?oc=5",
-   "published_at": "2026-11-25T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 365,
-   "_part": "news"
-  },
-  {
-   "item_id": "cmt_news_378_xTUFpMTR3Q21Qc2NSYTJ5UlF1bDRISGc0dWhMNFU",
-   "title": "Major sporting and cultural events: MPs urge new government approach to protect standing on world stage",
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOTWNnclBvWk9YXy1kdUZnSEVlZXd0M3JvdlBkQ01YNXpITGN1bzZmVTJPR2NIbFZQd3IyTkEwV1BNYjFObmZqbFZrd1JIc2RhczlNdl9BbnByWXREVmE1dlZ1SDh4UUJ3MmJrbWh4UnF6YVN6MHJtUmtWRzNfaVNrcHc0V2JxNDlzQ2dVSTRfMkp6cUtpSm1oT2dhVFFkNGg2UzlQS1g0T1IwOWZ3RmIxYzNEOFhMVWpXQTZaMEk0YzRNYUROdHpmMENhMGl4dUh1cG5pU1BIZEtJWlZqT0xleHJSZHc4WnRMTjVjVEZZTlh0VDh5MzJNMHhPYUl0N1FreXNHWFpmSWhrQ3ZmR0MxTUFpMTR3Q21Qc2NSYTJ5UlF1bDRISGc0dWhMNFU?oc=5",
-   "published_at": "2026-11-25T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 378,
-   "_part": "news"
   },
   {
    "item_id": "cmt_pub_55954",

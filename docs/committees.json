@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:51:06+00:00",
+ "generated_at": "2026-12-28T16:39:25+00:00",
  "committee_ids": [
   81,
   135,
@@ -15,7 +15,21 @@
   821,
   830
  ],
- "failed": [],
+ "failed": [
+  "81/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "135/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "158/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "170/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "175/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "193/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "365/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "378/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "430/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "517/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "783/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "821/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "830/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco"
+ ],
  "items": [
   {
    "item_id": "cmt_ev_29128",

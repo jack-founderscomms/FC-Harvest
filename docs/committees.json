@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:53:28+00:00",
+ "generated_at": "2026-12-29T15:00:12+00:00",
  "committee_ids": [
   81,
   135,
@@ -93,6 +93,16 @@
    "_is_event": true,
    "committee_id": 517,
    "_part": "events"
+  },
+  {
+   "item_id": "cmt_pub_56508",
+   "title": "Correspondence with Minister for Artificial Intelligence, re AI technical standards, 23 December 2026",
+   "url": "https://committees.parliament.uk/publications/56508/documents/319312/default/",
+   "published_at": "2026-12-29T13:38:00",
+   "summary": "Correspondence",
+   "doc_type": "committee correspondence",
+   "committee_id": 135,
+   "_part": "publications"
   },
   {
    "item_id": "cmt_inq_10203",
@@ -1719,16 +1729,6 @@
    "title": "Correspondence from Minister for Creative Industries, Media and Online Safety, DCMS, re critical undersea infrastructure, 22 October 2026",
    "url": "https://committees.parliament.uk/publications/55690/documents/309533/default/",
    "published_at": "2026-11-04T12:35:00",
-   "summary": "Correspondence",
-   "doc_type": "committee correspondence",
-   "committee_id": 135,
-   "_part": "publications"
-  },
-  {
-   "item_id": "cmt_pub_55689",
-   "title": "Correspondence from Sir Ian Chapman, CEO of UKRI, re Local Innovation Partnership Fund, 28 October 2026",
-   "url": "https://committees.parliament.uk/publications/55689/documents/309532/default/",
-   "published_at": "2026-11-04T12:33:00",
    "summary": "Correspondence",
    "doc_type": "committee correspondence",
    "committee_id": 135,

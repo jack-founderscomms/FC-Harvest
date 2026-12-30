@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:30:16+00:00",
+ "generated_at": "2026-12-30T20:51:14+00:00",
  "committee_ids": [
   81,
   135,
@@ -15,21 +15,7 @@
   821,
   830
  ],
- "failed": [
-  "81/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
-  "135/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
-  "158/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
-  "170/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
-  "175/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
-  "193/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
-  "365/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
-  "378/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
-  "430/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
-  "517/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
-  "783/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
-  "821/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
-  "830/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco"
- ],
+ "failed": [],
  "items": [
   {
    "item_id": "cmt_ev_29128",
@@ -80,7 +66,7 @@
    "title": "Formal meeting (oral evidence session): Work of the Financial Conduct Authority",
    "url": "https://committees.parliament.uk/event/29201/",
    "published_at": "2027-01-06T13:45:00",
-   "summary": "TBC",
+   "summary": "The Grimond Room, Portcullis House",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 158,
@@ -157,6 +143,16 @@
    "doc_type": "committee correspondence",
    "committee_id": 158,
    "_part": "publications"
+  },
+  {
+   "item_id": "cmt_news_158_LRUhJMFFYd2ZFR3J1ejFfUFQ1VEZyQ1g1UVYyN0E",
+   "title": "Correspondence",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0hzaGVsWTJqalhpdXNNd2VKdmtPRUdEQ2FkZEc0X3VtbV9pYURTYmNEQ1c0OWxyNkMxQ1VfZk03TkJjNndiUjUxWUJDVzA5cExhMkRiQjZLWE5mdnFncGRxY3RveE83ZXdaLU9DRmRnRW44dWozRzdqMkI1aHNLRUhJMFFYd2ZFR3J1ejFfUFQ1VEZyQ1g1UVYyN0E?oc=5",
+   "published_at": "2026-12-17T08:00:00+00:00",
+   "summary": "",
+   "doc_type": "committee news",
+   "committee_id": 158,
+   "_part": "news"
   },
   {
    "item_id": "cmt_pub_56354",
@@ -1207,16 +1203,6 @@
    "doc_type": "committee correspondence",
    "committee_id": 378,
    "_part": "publications"
-  },
-  {
-   "item_id": "cmt_news_430_UlR5bG5Db0cyNF8zVUswTWQtM1kwekd1OEpFaURR",
-   "title": "Applications are now open for schools to take part in the next Youth Engagement Programme",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbWRNLXA3SFowZlJlaHBNNUppc0IzYmdnZUFrZ1QwOUczalF4WFRLYkw1OVhKdnFMNEVHa05nWHZ2d2pJRVNuak1jcTlKYXJLaV9HODk2Z3IyRmNJRjJ3eUFDdm5tVFJTUEhVamJ5aXZYM1ptaXJXQlIzR1VvdXBfRGlyMUY4QzVLa0E3bjdRQ0N5X0VJTmhHa0drMFU0LVBSaWljOFhPYV8wTkxEVms4bXl3LUFGYlBLLXR6WHlhSVppN1owVHlrWXlQVE40clpzQ2hVWklEcVhhLTJKQWVoM0EtN2ZzWHFGUlR5bG5Db0cyNF8zVUswTWQtM1kwekd1OEpFaURR?oc=5",
-   "published_at": "2026-11-30T08:00:00+00:00",
-   "summary": "",
-   "doc_type": "committee news",
-   "committee_id": 430,
-   "_part": "news"
   },
   {
    "item_id": "cmt_inq_10172",

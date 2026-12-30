@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:14:47+00:00",
+ "generated_at": "2026-12-30T14:30:16+00:00",
  "committee_ids": [
   81,
   135,
@@ -15,7 +15,21 @@
   821,
   830
  ],
- "failed": [],
+ "failed": [
+  "81/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "135/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "158/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "170/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "175/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "193/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "365/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "378/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "430/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "517/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "783/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "821/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco",
+  "830/news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acommittees.parliament.uk%2Fco"
+ ],
  "items": [
   {
    "item_id": "cmt_ev_29128",
@@ -74,10 +88,10 @@
   },
   {
    "item_id": "cmt_ev_29119",
-   "title": "Formal meeting (oral evidence session)",
+   "title": "Formal meeting (oral evidence session): Royal Mail",
    "url": "https://committees.parliament.uk/event/29119/",
    "published_at": "2027-01-05T14:00:00",
-   "summary": "TBC",
+   "summary": "The Grimond Room, Portcullis House",
    "doc_type": "committee hearing",
    "_is_event": true,
    "committee_id": 365,
